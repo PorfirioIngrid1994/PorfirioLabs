@@ -1,0 +1,45 @@
+/* ---- Big Number ---- */
+.big-number {
+  text-align: center;
+  padding: var(--space-lg) var(--space-md);
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.big-number--visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.big-number__value {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.big-number__digits {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.big-number__prefix,
+.big-number__suffix {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 600;
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+.big-number__label {
+  margin-top: var(--space-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}

@@ -1,0 +1,64 @@
+/* ---- Carousel ---- */
+.carousel {
+  margin: var(--space-xl) 0;
+}
+
+.carousel__title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.carousel__viewport {
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+}
+
+.carousel__track {
+  display: flex;
+  gap: var(--space-md);
+  will-change: transform;
+}
+
+.carousel__item {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  min-width: 180px;
+  transition: var(--transition-fast);
+}
+
+.carousel__item:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-accent);
+  transform: translateY(-2px);
+}
+
+.carousel__icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.carousel__name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.carousel__desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+}

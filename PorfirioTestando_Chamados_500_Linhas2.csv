@@ -1,0 +1,501 @@
+﻿ID;Tipo Solicitação;Solicitante;Assunto;Departamento;Categoria;Subcategoria;Item;Responsável;Prioridade;Impacto;Data Abertura;Data Resolução;TPA;TR;TMS;Status;Problema Resolvido?;Nota da pesquisa;Nota do atendimento;Observação
+1;Melhoria;Usuário_41;Solicitação 1;Qualidade;Sistema;ERP;Item D;Ana;Alta;Alto;2026-04-23;2026-05-01;4,93;66,5;9,64;Aberto;Não;2;2;Observação fictícia 1
+2;Requisição;Usuário_11;Solicitação 2;Logística;Processo;Cadastro;Item C;Carlos;Baixa;Alto;2025-08-20;2025-08-23;4,74;62,94;44,4;Resolvido;Sim;2;1;Observação fictícia 2
+3;Requisição;Usuário_70;Solicitação 3;Financeiro;Hardware;Power BI;Item C;Marina;Crítica;Médio;2025-07-24;2025-08-04;3,84;31,4;26,11;Aberto;Não;5;3;Observação fictícia 3
+4;Dúvida;Usuário_109;Solicitação 4;Qualidade;Hardware;Power BI;Item C;Julia;Crítica;Médio;2026-04-26;2026-05-08;14,26;28,83;19,69;Aberto;Não;2;4;Observação fictícia 4
+5;Melhoria;Usuário_48;Solicitação 5;Financeiro;Processo;Notebook;Item A;Marina;Alta;Médio;2025-06-05;2025-06-05;12,16;64,48;17,32;Em Andamento;Não;4;4;Observação fictícia 5
+6;Melhoria;Usuário_3;Solicitação 6;Compras;Acesso;Power BI;Item C;Carlos;Alta;Baixo;2025-02-02;2025-02-13;19,99;50,7;6,96;Fechado;Sim;2;4;Observação fictícia 6
+7;Incidente;Usuário_13;Solicitação 7;TI;Hardware;Notebook;Item B;Julia;Média;Alto;2025-11-10;2025-11-17;15,41;55,56;2,61;Em Andamento;Não;5;2;Observação fictícia 7
+8;Dúvida;Usuário_24;Solicitação 8;Logística;Relatório;ERP;Item B;Ana;Alta;Alto;2026-03-28;2026-04-09;7,98;32,6;42,52;Fechado;Sim;3;4;Observação fictícia 8
+9;Requisição;Usuário_12;Solicitação 9;Qualidade;Sistema;Rede;Item C;Ana;Crítica;Médio;2025-12-09;2025-12-28;1,34;29,74;30,86;Resolvido;Sim;4;3;Observação fictícia 9
+10;Melhoria;Usuário_59;Solicitação 10;Operações;Relatório;ERP;Item D;Carlos;Média;Médio;2025-07-03;2025-07-12;3,29;46,42;39,09;Resolvido;Sim;5;1;Observação fictícia 10
+11;Incidente;Usuário_100;Solicitação 11;Compras;Sistema;Notebook;Item B;Marina;Alta;Alto;2025-12-24;2026-01-13;7,16;55,34;42,58;Em Andamento;Não;3;4;Observação fictícia 11
+12;Melhoria;Usuário_80;Solicitação 12;Logística;Relatório;Rede;Item D;Carlos;Média;Baixo;2025-09-21;2025-09-30;1,95;46,35;44,32;Aberto;Não;4;2;Observação fictícia 12
+13;Requisição;Usuário_90;Solicitação 13;Qualidade;Sistema;ERP;Item A;João;Alta;Médio;2025-12-31;2026-01-11;7,09;3,94;27,54;Aberto;Não;4;2;Observação fictícia 13
+14;Melhoria;Usuário_5;Solicitação 14;RH;Relatório;ERP;Item A;Marina;Alta;Alto;2025-12-03;2025-12-06;1,35;31,17;23,25;Fechado;Sim;3;5;Observação fictícia 14
+15;Melhoria;Usuário_18;Solicitação 15;Logística;Hardware;ERP;Item C;Ana;Crítica;Baixo;2025-01-07;2025-01-14;20,86;54,92;41,74;Aberto;Não;2;1;Observação fictícia 15
+16;Melhoria;Usuário_72;Solicitação 16;Operações;Relatório;Power BI;Item D;Julia;Baixa;Baixo;2025-06-19;2025-06-21;8,95;55,22;3,45;Aberto;Não;1;3;Observação fictícia 16
+17;Incidente;Usuário_16;Solicitação 17;Operações;Relatório;ERP;Item A;Pedro;Média;Médio;2025-07-12;2025-07-25;0,8;43,53;12,19;Em Andamento;Não;1;3;Observação fictícia 17
+18;Incidente;Usuário_59;Solicitação 18;RH;Relatório;Notebook;Item C;Ana;Média;Médio;2025-05-15;2025-05-21;15,94;29,23;1,29;Em Andamento;Não;3;2;Observação fictícia 18
+19;Incidente;Usuário_106;Solicitação 19;Qualidade;Acesso;Cadastro;Item B;Pedro;Alta;Alto;2025-10-25;2025-11-14;15,37;46,61;20,89;Resolvido;Sim;4;4;Observação fictícia 19
+20;Incidente;Usuário_81;Solicitação 20;Logística;Sistema;Rede;Item C;Carlos;Baixa;Baixo;2026-01-19;2026-01-20;23,3;70,29;21,68;Fechado;Sim;2;1;Observação fictícia 20
+21;Requisição;Usuário_52;Solicitação 21;Qualidade;Hardware;Cadastro;Item D;Marina;Alta;Médio;2025-06-17;2025-06-28;7,18;66,89;29,22;Resolvido;Sim;4;3;Observação fictícia 21
+22;Requisição;Usuário_74;Solicitação 22;RH;Sistema;Power BI;Item D;Carlos;Alta;Baixo;2025-09-22;2025-10-11;14,27;46,61;11,86;Fechado;Sim;3;5;Observação fictícia 22
+23;Dúvida;Usuário_76;Solicitação 23;Compras;Processo;ERP;Item C;Julia;Crítica;Baixo;2026-05-12;2026-05-27;7,65;4,38;20,97;Em Andamento;Não;1;4;Observação fictícia 23
+24;Dúvida;Usuário_64;Solicitação 24;Financeiro;Acesso;ERP;Item A;Pedro;Baixa;Alto;2025-10-12;2025-10-18;15,76;32,35;14,86;Fechado;Sim;2;5;Observação fictícia 24
+25;Requisição;Usuário_44;Solicitação 25;TI;Acesso;Cadastro;Item B;Pedro;Crítica;Alto;2025-05-29;2025-06-15;10,76;64,27;21;Resolvido;Sim;4;2;Observação fictícia 25
+26;Requisição;Usuário_8;Solicitação 26;Qualidade;Relatório;Power BI;Item A;Ana;Alta;Baixo;2025-07-01;2025-07-11;22,4;62,85;46,91;Aberto;Não;2;5;Observação fictícia 26
+27;Melhoria;Usuário_15;Solicitação 27;Financeiro;Acesso;ERP;Item D;Carlos;Alta;Médio;2026-02-14;2026-03-01;19,9;26,63;45,34;Fechado;Sim;5;4;Observação fictícia 27
+28;Incidente;Usuário_14;Solicitação 28;TI;Hardware;Power BI;Item D;Pedro;Baixa;Médio;2025-09-16;2025-10-05;18,72;1,55;45,88;Fechado;Sim;1;5;Observação fictícia 28
+29;Melhoria;Usuário_15;Solicitação 29;Compras;Hardware;ERP;Item B;Julia;Crítica;Alto;2025-07-30;2025-08-07;16,98;22,25;44,71;Em Andamento;Não;1;1;Observação fictícia 29
+30;Dúvida;Usuário_47;Solicitação 30;Financeiro;Acesso;Notebook;Item B;João;Média;Médio;2025-08-29;2025-09-13;1,65;37,68;18,34;Em Andamento;Não;5;3;Observação fictícia 30
+31;Incidente;Usuário_22;Solicitação 31;Financeiro;Processo;ERP;Item A;Pedro;Crítica;Baixo;2026-02-02;2026-02-22;23,66;71,02;10,96;Aberto;Não;1;3;Observação fictícia 31
+32;Dúvida;Usuário_93;Solicitação 32;Logística;Hardware;Power BI;Item A;Julia;Baixa;Baixo;2025-04-16;2025-04-25;3,55;48,58;30,38;Aberto;Não;3;3;Observação fictícia 32
+33;Incidente;Usuário_110;Solicitação 33;Compras;Sistema;Power BI;Item A;Pedro;Alta;Alto;2025-10-21;2025-10-25;22,49;13,28;19,4;Resolvido;Sim;1;2;Observação fictícia 33
+34;Melhoria;Usuário_26;Solicitação 34;Logística;Processo;Notebook;Item D;Ana;Média;Alto;2025-05-14;2025-05-14;6,4;35,39;36,18;Aberto;Não;2;2;Observação fictícia 34
+35;Melhoria;Usuário_24;Solicitação 35;Qualidade;Acesso;Power BI;Item B;João;Alta;Médio;2025-02-03;2025-02-08;21,31;32,35;47,4;Em Andamento;Não;4;2;Observação fictícia 35
+36;Incidente;Usuário_61;Solicitação 36;Financeiro;Hardware;Rede;Item B;Ana;Média;Alto;2025-12-21;2026-01-01;21,73;51,48;37,2;Aberto;Não;1;5;Observação fictícia 36
+37;Incidente;Usuário_77;Solicitação 37;Qualidade;Hardware;ERP;Item A;João;Crítica;Alto;2025-09-20;2025-09-29;7,62;0,54;6,45;Fechado;Sim;5;5;Observação fictícia 37
+38;Requisição;Usuário_83;Solicitação 38;Operações;Sistema;Cadastro;Item D;Julia;Média;Baixo;2025-04-29;2025-04-29;18,74;51,2;11,63;Em Andamento;Não;3;2;Observação fictícia 38
+39;Dúvida;Usuário_83;Solicitação 39;Compras;Acesso;Notebook;Item C;Julia;Crítica;Alto;2025-01-31;2025-02-01;19,57;49,21;33,17;Resolvido;Sim;4;1;Observação fictícia 39
+40;Melhoria;Usuário_12;Solicitação 40;TI;Hardware;ERP;Item B;João;Média;Alto;2025-07-17;2025-07-26;12,45;27,45;34,28;Aberto;Não;1;5;Observação fictícia 40
+41;Incidente;Usuário_118;Solicitação 41;Compras;Acesso;ERP;Item C;Julia;Crítica;Baixo;2025-07-02;2025-07-20;18,33;4,08;23,02;Fechado;Sim;3;2;Observação fictícia 41
+42;Dúvida;Usuário_113;Solicitação 42;Operações;Relatório;Notebook;Item A;Marina;Baixa;Baixo;2025-03-27;2025-03-28;6,81;38,79;40,16;Resolvido;Sim;2;3;Observação fictícia 42
+43;Dúvida;Usuário_108;Solicitação 43;RH;Relatório;Rede;Item C;Pedro;Alta;Médio;2025-01-20;2025-02-02;9,36;53,9;25,73;Aberto;Não;4;3;Observação fictícia 43
+44;Requisição;Usuário_1;Solicitação 44;Logística;Relatório;Power BI;Item A;Carlos;Alta;Médio;2025-12-20;2026-01-02;5,24;27,84;47,9;Em Andamento;Não;2;3;Observação fictícia 44
+45;Dúvida;Usuário_69;Solicitação 45;TI;Acesso;Rede;Item D;Marina;Alta;Alto;2025-06-15;2025-06-28;4,98;40,16;32,34;Aberto;Não;1;4;Observação fictícia 45
+46;Dúvida;Usuário_56;Solicitação 46;RH;Relatório;Cadastro;Item C;Marina;Média;Baixo;2026-02-14;2026-03-04;9,67;55,66;34,52;Em Andamento;Não;2;1;Observação fictícia 46
+47;Incidente;Usuário_52;Solicitação 47;TI;Hardware;Power BI;Item D;João;Alta;Alto;2025-10-13;2025-10-17;21,41;23,33;36,28;Aberto;Não;4;1;Observação fictícia 47
+48;Requisição;Usuário_39;Solicitação 48;Qualidade;Processo;Cadastro;Item D;Marina;Baixa;Baixo;2025-09-26;2025-10-14;20,51;23,07;34,35;Fechado;Sim;2;3;Observação fictícia 48
+49;Melhoria;Usuário_74;Solicitação 49;Compras;Relatório;ERP;Item A;Julia;Baixa;Alto;2025-05-11;2025-05-16;4,03;28,88;32,29;Fechado;Sim;1;1;Observação fictícia 49
+50;Melhoria;Usuário_1;Solicitação 50;TI;Hardware;ERP;Item C;Marina;Baixa;Alto;2025-08-28;2025-08-29;11,8;31,53;15,34;Fechado;Sim;2;2;Observação fictícia 50
+51;Dúvida;Usuário_80;Solicitação 51;Qualidade;Sistema;Power BI;Item C;Marina;Alta;Baixo;2025-12-06;2025-12-07;5,91;35,99;34,26;Aberto;Não;4;3;Observação fictícia 51
+52;Requisição;Usuário_118;Solicitação 52;TI;Relatório;Rede;Item B;Marina;Baixa;Alto;2025-09-22;2025-10-07;11,23;59,09;9,21;Em Andamento;Não;2;4;Observação fictícia 52
+53;Dúvida;Usuário_44;Solicitação 53;Qualidade;Relatório;Rede;Item C;Julia;Crítica;Médio;2025-02-22;2025-02-26;11,63;64,01;32,79;Em Andamento;Não;1;5;Observação fictícia 53
+54;Dúvida;Usuário_86;Solicitação 54;Compras;Acesso;ERP;Item C;Pedro;Baixa;Baixo;2025-09-01;2025-09-03;12,56;51,56;42,94;Fechado;Sim;1;1;Observação fictícia 54
+55;Incidente;Usuário_29;Solicitação 55;Operações;Processo;ERP;Item C;João;Crítica;Médio;2025-09-24;2025-10-05;8,64;13,98;38,12;Resolvido;Sim;3;1;Observação fictícia 55
+56;Dúvida;Usuário_84;Solicitação 56;TI;Sistema;Cadastro;Item D;Julia;Crítica;Alto;2025-06-17;2025-06-25;15,4;21,73;28,88;Fechado;Sim;2;2;Observação fictícia 56
+57;Requisição;Usuário_25;Solicitação 57;Compras;Hardware;Cadastro;Item A;Carlos;Crítica;Alto;2025-06-14;2025-06-29;19,44;45,53;35,6;Aberto;Não;2;3;Observação fictícia 57
+58;Incidente;Usuário_111;Solicitação 58;TI;Hardware;Power BI;Item B;Ana;Alta;Médio;2025-07-25;2025-08-10;16,72;65,95;23,33;Resolvido;Sim;3;3;Observação fictícia 58
+59;Melhoria;Usuário_73;Solicitação 59;Financeiro;Relatório;Notebook;Item A;Ana;Crítica;Médio;2025-11-13;2025-11-17;10,67;11,09;22,12;Aberto;Não;1;2;Observação fictícia 59
+60;Incidente;Usuário_109;Solicitação 60;Qualidade;Acesso;Power BI;Item B;Marina;Baixa;Alto;2025-12-21;2026-01-06;11,64;14,63;12,41;Resolvido;Sim;2;5;Observação fictícia 60
+61;Dúvida;Usuário_14;Solicitação 61;Operações;Processo;Cadastro;Item C;Carlos;Baixa;Alto;2025-11-23;2025-11-30;8,66;12,59;27,72;Em Andamento;Não;2;2;Observação fictícia 61
+62;Dúvida;Usuário_76;Solicitação 62;Operações;Relatório;Power BI;Item B;João;Média;Alto;2026-01-05;2026-01-13;10,6;60,56;11,26;Fechado;Sim;2;5;Observação fictícia 62
+63;Melhoria;Usuário_21;Solicitação 63;TI;Sistema;ERP;Item B;Julia;Baixa;Alto;2025-11-13;2025-12-01;21,73;13,46;30,13;Resolvido;Sim;1;1;Observação fictícia 63
+64;Dúvida;Usuário_110;Solicitação 64;Financeiro;Hardware;ERP;Item A;Marina;Crítica;Médio;2026-04-30;2026-05-17;1,39;29,2;39,95;Resolvido;Sim;1;1;Observação fictícia 64
+65;Dúvida;Usuário_57;Solicitação 65;Qualidade;Relatório;ERP;Item D;Carlos;Baixa;Baixo;2025-09-30;2025-10-05;0,76;41,23;2,54;Em Andamento;Não;4;5;Observação fictícia 65
+66;Melhoria;Usuário_119;Solicitação 66;RH;Relatório;ERP;Item C;João;Baixa;Médio;2025-04-03;2025-04-14;21,72;2,73;8,68;Resolvido;Sim;1;4;Observação fictícia 66
+67;Requisição;Usuário_24;Solicitação 67;Logística;Hardware;Cadastro;Item C;Carlos;Crítica;Baixo;2025-08-14;2025-08-29;20,75;44,73;30,22;Resolvido;Sim;4;5;Observação fictícia 67
+68;Requisição;Usuário_71;Solicitação 68;Financeiro;Relatório;Power BI;Item A;Marina;Alta;Médio;2025-11-08;2025-11-18;6,03;14,89;29,67;Em Andamento;Não;1;2;Observação fictícia 68
+69;Incidente;Usuário_8;Solicitação 69;Logística;Relatório;ERP;Item B;João;Média;Médio;2025-08-12;2025-08-23;3,24;68,82;4,62;Em Andamento;Não;4;4;Observação fictícia 69
+70;Dúvida;Usuário_112;Solicitação 70;Operações;Acesso;ERP;Item D;Julia;Baixa;Médio;2025-07-21;2025-07-23;2,32;62,4;16,13;Aberto;Não;3;4;Observação fictícia 70
+71;Incidente;Usuário_86;Solicitação 71;TI;Hardware;Rede;Item A;Julia;Crítica;Médio;2026-03-23;2026-04-08;20,27;54,75;11,94;Fechado;Sim;3;1;Observação fictícia 71
+72;Requisição;Usuário_10;Solicitação 72;Financeiro;Sistema;Rede;Item A;Marina;Baixa;Alto;2026-04-11;2026-04-24;20,09;37,55;27,12;Fechado;Sim;1;5;Observação fictícia 72
+73;Melhoria;Usuário_70;Solicitação 73;RH;Hardware;Power BI;Item B;Carlos;Alta;Baixo;2025-10-04;2025-10-10;21,63;14,17;17,57;Fechado;Sim;3;4;Observação fictícia 73
+74;Incidente;Usuário_77;Solicitação 74;Qualidade;Sistema;Rede;Item C;Ana;Média;Baixo;2025-09-23;2025-10-12;3,79;54,68;23,86;Aberto;Não;3;5;Observação fictícia 74
+75;Requisição;Usuário_88;Solicitação 75;RH;Hardware;Notebook;Item B;Carlos;Crítica;Baixo;2025-10-17;2025-10-31;9,79;59,51;8,35;Fechado;Sim;1;3;Observação fictícia 75
+76;Incidente;Usuário_37;Solicitação 76;Qualidade;Relatório;ERP;Item B;Ana;Baixa;Alto;2025-11-13;2025-11-16;13,69;50,67;12,8;Resolvido;Sim;2;3;Observação fictícia 76
+77;Dúvida;Usuário_70;Solicitação 77;TI;Hardware;ERP;Item D;Ana;Média;Médio;2025-11-07;2025-11-17;6,28;51,94;27,72;Fechado;Sim;5;4;Observação fictícia 77
+78;Incidente;Usuário_61;Solicitação 78;Financeiro;Processo;Rede;Item A;Pedro;Baixa;Médio;2025-05-10;2025-05-19;16,28;25,51;17,83;Fechado;Sim;5;3;Observação fictícia 78
+79;Melhoria;Usuário_57;Solicitação 79;Compras;Processo;ERP;Item C;Ana;Crítica;Alto;2025-06-09;2025-06-29;11,77;36,33;44,46;Em Andamento;Não;4;5;Observação fictícia 79
+80;Melhoria;Usuário_70;Solicitação 80;Qualidade;Relatório;Cadastro;Item B;Marina;Crítica;Alto;2025-07-02;2025-07-09;23,75;9,54;22,13;Resolvido;Sim;4;1;Observação fictícia 80
+81;Melhoria;Usuário_67;Solicitação 81;RH;Acesso;Notebook;Item C;Ana;Baixa;Alto;2026-05-07;2026-05-25;7,85;29,46;13,38;Resolvido;Sim;1;2;Observação fictícia 81
+82;Dúvida;Usuário_41;Solicitação 82;RH;Sistema;Cadastro;Item B;Ana;Média;Alto;2025-08-14;2025-08-25;15,68;65,65;1,4;Aberto;Não;1;1;Observação fictícia 82
+83;Melhoria;Usuário_44;Solicitação 83;TI;Processo;ERP;Item A;Marina;Baixa;Médio;2025-06-11;2025-07-01;5,54;51,02;28,6;Em Andamento;Não;2;4;Observação fictícia 83
+84;Dúvida;Usuário_68;Solicitação 84;Operações;Hardware;Cadastro;Item B;João;Baixa;Baixo;2025-01-21;2025-02-03;7,52;40,76;15,28;Aberto;Não;2;5;Observação fictícia 84
+85;Requisição;Usuário_14;Solicitação 85;Qualidade;Hardware;Rede;Item C;Marina;Baixa;Alto;2025-05-11;2025-05-13;3,54;36,27;40,53;Fechado;Sim;4;5;Observação fictícia 85
+86;Dúvida;Usuário_15;Solicitação 86;Operações;Hardware;Cadastro;Item B;Ana;Média;Baixo;2025-02-11;2025-03-01;4,69;12,17;22,79;Aberto;Não;3;3;Observação fictícia 86
+87;Requisição;Usuário_42;Solicitação 87;Compras;Sistema;Rede;Item A;Pedro;Crítica;Alto;2025-11-17;2025-11-29;2,83;5,77;43,59;Em Andamento;Não;5;5;Observação fictícia 87
+88;Dúvida;Usuário_54;Solicitação 88;Compras;Hardware;ERP;Item A;João;Alta;Médio;2025-06-14;2025-06-26;14,08;22,49;33,71;Fechado;Sim;1;3;Observação fictícia 88
+89;Dúvida;Usuário_116;Solicitação 89;Qualidade;Processo;Power BI;Item B;João;Baixa;Alto;2025-05-11;2025-05-23;16,68;23,78;43,31;Fechado;Sim;4;4;Observação fictícia 89
+90;Incidente;Usuário_74;Solicitação 90;Logística;Acesso;Cadastro;Item D;Ana;Alta;Médio;2025-11-20;2025-12-03;22,88;47,76;12,12;Aberto;Não;5;3;Observação fictícia 90
+91;Dúvida;Usuário_47;Solicitação 91;Financeiro;Acesso;Rede;Item D;Carlos;Média;Baixo;2025-05-12;2025-05-30;20,88;53,95;47,32;Aberto;Não;4;2;Observação fictícia 91
+92;Requisição;Usuário_44;Solicitação 92;Financeiro;Relatório;Rede;Item D;Carlos;Média;Baixo;2025-12-05;2025-12-09;1,9;63,92;31,98;Aberto;Não;4;3;Observação fictícia 92
+93;Melhoria;Usuário_55;Solicitação 93;Operações;Processo;Cadastro;Item A;João;Baixa;Alto;2026-04-25;2026-05-03;13,54;10,12;11,51;Em Andamento;Não;4;3;Observação fictícia 93
+94;Melhoria;Usuário_13;Solicitação 94;Operações;Relatório;Cadastro;Item B;Carlos;Alta;Médio;2025-05-16;2025-05-25;14,22;14,98;36,74;Resolvido;Sim;5;1;Observação fictícia 94
+95;Requisição;Usuário_79;Solicitação 95;Qualidade;Sistema;ERP;Item C;Ana;Média;Médio;2025-02-07;2025-02-25;12,42;42,66;11,29;Resolvido;Sim;3;2;Observação fictícia 95
+96;Incidente;Usuário_12;Solicitação 96;Financeiro;Acesso;Rede;Item C;João;Baixa;Baixo;2026-02-13;2026-02-15;7,86;40,46;31,93;Aberto;Não;5;5;Observação fictícia 96
+97;Melhoria;Usuário_97;Solicitação 97;RH;Hardware;Notebook;Item A;João;Média;Alto;2025-11-09;2025-11-13;7,06;59,69;10,73;Em Andamento;Não;4;1;Observação fictícia 97
+98;Requisição;Usuário_21;Solicitação 98;Qualidade;Relatório;Power BI;Item B;Julia;Crítica;Alto;2025-12-12;2025-12-29;14,07;66,58;36,53;Em Andamento;Não;5;1;Observação fictícia 98
+99;Dúvida;Usuário_26;Solicitação 99;RH;Sistema;Rede;Item B;Julia;Crítica;Médio;2026-01-10;2026-01-15;3,9;6,66;39,63;Aberto;Não;5;5;Observação fictícia 99
+100;Incidente;Usuário_119;Solicitação 100;Logística;Sistema;Notebook;Item D;Ana;Alta;Alto;2026-02-14;2026-03-04;10,66;53,57;39,08;Em Andamento;Não;5;2;Observação fictícia 100
+101;Melhoria;Usuário_110;Solicitação 101;Qualidade;Sistema;Rede;Item B;João;Alta;Médio;2025-01-13;2025-01-24;7,34;71,34;13,01;Aberto;Não;5;5;Observação fictícia 101
+102;Melhoria;Usuário_42;Solicitação 102;Operações;Relatório;Rede;Item D;João;Baixa;Baixo;2025-11-19;2025-12-05;15,97;2,27;41,52;Em Andamento;Não;5;3;Observação fictícia 102
+103;Melhoria;Usuário_85;Solicitação 103;RH;Processo;Rede;Item B;Julia;Média;Médio;2025-07-15;2025-07-31;8,48;50,2;17,49;Em Andamento;Não;3;5;Observação fictícia 103
+104;Melhoria;Usuário_60;Solicitação 104;Compras;Relatório;Cadastro;Item D;Julia;Alta;Médio;2026-01-30;2026-02-19;18,06;7,86;31,5;Aberto;Não;3;4;Observação fictícia 104
+105;Dúvida;Usuário_114;Solicitação 105;Qualidade;Acesso;Cadastro;Item C;Pedro;Crítica;Alto;2026-01-06;2026-01-09;6,42;65,42;8,16;Aberto;Não;1;4;Observação fictícia 105
+106;Requisição;Usuário_68;Solicitação 106;Compras;Relatório;Cadastro;Item A;João;Baixa;Médio;2025-01-19;2025-01-20;18,91;21,56;22,29;Resolvido;Sim;1;2;Observação fictícia 106
+107;Dúvida;Usuário_19;Solicitação 107;Compras;Relatório;Rede;Item A;Marina;Crítica;Alto;2025-12-08;2025-12-22;8,91;53,73;5,52;Resolvido;Sim;3;1;Observação fictícia 107
+108;Incidente;Usuário_29;Solicitação 108;Compras;Relatório;ERP;Item C;Julia;Baixa;Médio;2025-09-28;2025-09-28;8,54;71,7;10,03;Resolvido;Sim;4;1;Observação fictícia 108
+109;Dúvida;Usuário_32;Solicitação 109;Operações;Sistema;ERP;Item B;Pedro;Média;Alto;2026-04-20;2026-05-02;19,68;22,14;34,42;Aberto;Não;5;5;Observação fictícia 109
+110;Requisição;Usuário_116;Solicitação 110;TI;Sistema;Cadastro;Item D;Carlos;Crítica;Baixo;2026-03-27;2026-04-01;22,78;56,95;8,1;Aberto;Não;2;2;Observação fictícia 110
+111;Melhoria;Usuário_28;Solicitação 111;Logística;Sistema;Cadastro;Item D;Carlos;Crítica;Alto;2025-08-03;2025-08-19;21,46;25,75;22,56;Aberto;Não;2;4;Observação fictícia 111
+112;Requisição;Usuário_47;Solicitação 112;TI;Hardware;Notebook;Item A;Pedro;Alta;Alto;2025-03-17;2025-03-28;23,75;54,49;30,56;Aberto;Não;5;5;Observação fictícia 112
+113;Incidente;Usuário_8;Solicitação 113;RH;Acesso;Notebook;Item B;Ana;Baixa;Alto;2025-04-14;2025-05-01;10,17;60,5;3,53;Resolvido;Sim;5;5;Observação fictícia 113
+114;Melhoria;Usuário_26;Solicitação 114;Compras;Hardware;Cadastro;Item B;Marina;Crítica;Alto;2025-05-07;2025-05-18;15,24;54,19;12,93;Fechado;Sim;4;1;Observação fictícia 114
+115;Dúvida;Usuário_21;Solicitação 115;Operações;Hardware;Power BI;Item D;Julia;Média;Baixo;2025-02-11;2025-02-24;3,71;28,35;10,64;Aberto;Não;5;5;Observação fictícia 115
+116;Dúvida;Usuário_40;Solicitação 116;RH;Relatório;ERP;Item B;Julia;Alta;Baixo;2025-09-17;2025-09-25;13,59;45,36;36,05;Fechado;Sim;5;3;Observação fictícia 116
+117;Dúvida;Usuário_113;Solicitação 117;Compras;Acesso;ERP;Item A;João;Alta;Baixo;2025-02-20;2025-03-07;5,05;28,89;1,35;Em Andamento;Não;3;4;Observação fictícia 117
+118;Melhoria;Usuário_74;Solicitação 118;RH;Hardware;Notebook;Item C;Pedro;Crítica;Baixo;2025-12-31;2026-01-01;6,46;51,27;32,04;Resolvido;Sim;4;3;Observação fictícia 118
+119;Incidente;Usuário_23;Solicitação 119;Logística;Processo;Rede;Item A;Julia;Alta;Alto;2025-12-01;2025-12-08;20,47;3,33;6,53;Fechado;Sim;1;2;Observação fictícia 119
+120;Requisição;Usuário_39;Solicitação 120;TI;Hardware;ERP;Item D;Pedro;Crítica;Baixo;2025-03-05;2025-03-19;17,77;35,98;32,21;Em Andamento;Não;2;1;Observação fictícia 120
+121;Melhoria;Usuário_17;Solicitação 121;TI;Acesso;Rede;Item C;Ana;Baixa;Médio;2025-12-18;2025-12-30;4,31;7,77;12,32;Resolvido;Sim;5;3;Observação fictícia 121
+122;Incidente;Usuário_62;Solicitação 122;Logística;Acesso;Rede;Item A;Carlos;Alta;Médio;2026-01-13;2026-02-01;5,62;67,86;17,65;Em Andamento;Não;4;4;Observação fictícia 122
+123;Dúvida;Usuário_45;Solicitação 123;Logística;Sistema;Power BI;Item C;João;Baixa;Alto;2025-03-28;2025-04-09;3,17;39,24;33,69;Fechado;Sim;1;2;Observação fictícia 123
+124;Dúvida;Usuário_80;Solicitação 124;Compras;Processo;Notebook;Item D;Ana;Alta;Médio;2025-02-14;2025-02-25;10,47;28,32;41,62;Em Andamento;Não;1;3;Observação fictícia 124
+125;Melhoria;Usuário_83;Solicitação 125;Compras;Processo;Notebook;Item C;Pedro;Alta;Baixo;2025-07-15;2025-08-02;5,29;35,82;31,22;Fechado;Sim;5;4;Observação fictícia 125
+126;Dúvida;Usuário_81;Solicitação 126;RH;Acesso;Power BI;Item D;Pedro;Alta;Baixo;2026-03-21;2026-03-28;2,11;6,18;43,31;Em Andamento;Não;1;4;Observação fictícia 126
+127;Requisição;Usuário_110;Solicitação 127;Compras;Processo;Cadastro;Item C;Ana;Média;Alto;2025-08-06;2025-08-09;3,22;44,6;11,01;Resolvido;Sim;3;1;Observação fictícia 127
+128;Dúvida;Usuário_67;Solicitação 128;Operações;Hardware;Power BI;Item D;João;Alta;Médio;2025-03-18;2025-03-26;8,34;30,88;3,29;Aberto;Não;2;4;Observação fictícia 128
+129;Requisição;Usuário_103;Solicitação 129;Operações;Sistema;Power BI;Item C;Marina;Média;Médio;2025-07-13;2025-07-20;15,34;48,54;14,77;Em Andamento;Não;2;4;Observação fictícia 129
+130;Melhoria;Usuário_29;Solicitação 130;Qualidade;Relatório;Rede;Item B;Marina;Média;Alto;2025-10-24;2025-10-30;2,31;25,96;15,33;Fechado;Sim;5;3;Observação fictícia 130
+131;Incidente;Usuário_88;Solicitação 131;Operações;Hardware;Notebook;Item A;Julia;Alta;Baixo;2025-09-22;2025-09-30;18,48;12,63;8,25;Em Andamento;Não;4;5;Observação fictícia 131
+132;Requisição;Usuário_52;Solicitação 132;RH;Processo;Power BI;Item A;Julia;Média;Alto;2026-03-24;2026-03-27;10,75;33,96;20,07;Fechado;Sim;2;1;Observação fictícia 132
+133;Incidente;Usuário_86;Solicitação 133;Financeiro;Processo;ERP;Item A;João;Alta;Médio;2025-01-26;2025-02-14;18,26;63,15;37,71;Fechado;Sim;4;2;Observação fictícia 133
+134;Requisição;Usuário_20;Solicitação 134;Financeiro;Sistema;ERP;Item B;Carlos;Alta;Alto;2025-02-21;2025-02-28;20,18;39,6;15,31;Resolvido;Sim;1;4;Observação fictícia 134
+135;Melhoria;Usuário_78;Solicitação 135;Qualidade;Relatório;Power BI;Item B;Ana;Crítica;Médio;2026-01-11;2026-01-18;22,91;40,22;0,82;Aberto;Não;5;5;Observação fictícia 135
+136;Incidente;Usuário_57;Solicitação 136;RH;Acesso;Notebook;Item A;Pedro;Média;Baixo;2025-01-23;2025-02-06;4,36;15,95;12,29;Fechado;Sim;1;5;Observação fictícia 136
+137;Requisição;Usuário_38;Solicitação 137;Compras;Sistema;Power BI;Item D;João;Alta;Baixo;2025-02-17;2025-02-24;3,99;18,22;9,54;Fechado;Sim;2;1;Observação fictícia 137
+138;Requisição;Usuário_107;Solicitação 138;Financeiro;Hardware;ERP;Item A;Carlos;Crítica;Médio;2026-04-05;2026-04-10;22,3;4,97;36,92;Fechado;Sim;3;1;Observação fictícia 138
+139;Dúvida;Usuário_90;Solicitação 139;RH;Sistema;Rede;Item B;Pedro;Média;Baixo;2025-04-01;2025-04-05;17,96;8,41;24,38;Em Andamento;Não;3;3;Observação fictícia 139
+140;Requisição;Usuário_83;Solicitação 140;Logística;Hardware;Notebook;Item B;João;Baixa;Alto;2026-02-04;2026-02-21;3,41;21,68;16,6;Aberto;Não;1;3;Observação fictícia 140
+141;Dúvida;Usuário_69;Solicitação 141;Financeiro;Processo;Power BI;Item A;Pedro;Baixa;Baixo;2025-11-23;2025-12-01;9,89;47,34;18,17;Aberto;Não;4;3;Observação fictícia 141
+142;Incidente;Usuário_2;Solicitação 142;Qualidade;Processo;Notebook;Item C;Marina;Alta;Médio;2026-02-27;2026-03-05;17;34,73;39,37;Fechado;Sim;5;1;Observação fictícia 142
+143;Requisição;Usuário_57;Solicitação 143;RH;Processo;Power BI;Item B;Pedro;Crítica;Médio;2026-02-27;2026-03-04;12,75;71,18;35,15;Em Andamento;Não;3;2;Observação fictícia 143
+144;Incidente;Usuário_47;Solicitação 144;Qualidade;Acesso;Cadastro;Item B;Carlos;Baixa;Médio;2025-09-28;2025-10-02;4,47;40,31;34;Resolvido;Sim;4;3;Observação fictícia 144
+145;Requisição;Usuário_111;Solicitação 145;Compras;Sistema;Power BI;Item D;Marina;Alta;Alto;2025-09-28;2025-09-29;4,64;32,75;15,75;Resolvido;Sim;1;1;Observação fictícia 145
+146;Incidente;Usuário_93;Solicitação 146;Operações;Sistema;Power BI;Item D;Marina;Alta;Alto;2025-05-20;2025-05-20;18,18;27,49;17,43;Aberto;Não;2;5;Observação fictícia 146
+147;Requisição;Usuário_11;Solicitação 147;Logística;Processo;Cadastro;Item B;Pedro;Baixa;Baixo;2025-05-05;2025-05-11;1,07;66,12;39,62;Resolvido;Sim;2;5;Observação fictícia 147
+148;Incidente;Usuário_93;Solicitação 148;Operações;Hardware;Rede;Item D;Carlos;Baixa;Médio;2025-02-14;2025-03-04;2,99;33,08;7,88;Resolvido;Sim;5;3;Observação fictícia 148
+149;Dúvida;Usuário_18;Solicitação 149;Logística;Relatório;Notebook;Item B;João;Crítica;Baixo;2026-03-30;2026-04-14;16,08;48,59;22,46;Em Andamento;Não;5;2;Observação fictícia 149
+150;Melhoria;Usuário_16;Solicitação 150;Logística;Hardware;Cadastro;Item D;Pedro;Crítica;Alto;2026-01-13;2026-02-02;21,52;4,17;3,79;Fechado;Sim;5;5;Observação fictícia 150
+151;Dúvida;Usuário_86;Solicitação 151;Financeiro;Processo;Rede;Item B;Carlos;Crítica;Alto;2025-04-12;2025-04-20;7,63;71,53;27,74;Fechado;Sim;4;5;Observação fictícia 151
+152;Requisição;Usuário_54;Solicitação 152;Operações;Acesso;Rede;Item B;Carlos;Crítica;Baixo;2026-05-16;2026-05-30;9,37;53,43;43,9;Resolvido;Sim;1;5;Observação fictícia 152
+153;Requisição;Usuário_73;Solicitação 153;RH;Processo;Cadastro;Item A;Pedro;Baixa;Médio;2026-03-19;2026-03-30;16,25;5,53;28,11;Em Andamento;Não;3;5;Observação fictícia 153
+154;Dúvida;Usuário_40;Solicitação 154;RH;Acesso;Rede;Item D;Ana;Crítica;Médio;2025-03-19;2025-03-21;2,67;42,19;38,68;Aberto;Não;5;4;Observação fictícia 154
+155;Incidente;Usuário_100;Solicitação 155;Compras;Processo;ERP;Item A;Pedro;Crítica;Médio;2025-08-26;2025-09-13;7,81;15,01;44,01;Fechado;Sim;3;4;Observação fictícia 155
+156;Incidente;Usuário_15;Solicitação 156;Operações;Relatório;ERP;Item B;Ana;Alta;Baixo;2025-12-11;2025-12-20;18,24;42,31;28,88;Fechado;Sim;5;5;Observação fictícia 156
+157;Requisição;Usuário_66;Solicitação 157;Qualidade;Relatório;Notebook;Item B;Marina;Crítica;Médio;2025-10-21;2025-10-26;19,45;25,8;20,96;Fechado;Sim;2;2;Observação fictícia 157
+158;Incidente;Usuário_4;Solicitação 158;TI;Hardware;Power BI;Item C;Carlos;Média;Baixo;2025-06-06;2025-06-17;3,42;3,84;46,62;Fechado;Sim;1;1;Observação fictícia 158
+159;Dúvida;Usuário_53;Solicitação 159;TI;Processo;Rede;Item B;Ana;Média;Médio;2025-11-30;2025-12-05;20,49;47,71;10,9;Em Andamento;Não;5;5;Observação fictícia 159
+160;Incidente;Usuário_106;Solicitação 160;Compras;Hardware;ERP;Item D;Pedro;Alta;Alto;2025-05-15;2025-05-30;3,45;0,74;11,36;Fechado;Sim;1;2;Observação fictícia 160
+161;Melhoria;Usuário_39;Solicitação 161;Financeiro;Acesso;ERP;Item A;Carlos;Alta;Médio;2025-04-30;2025-05-19;23,32;60,45;11,06;Em Andamento;Não;3;1;Observação fictícia 161
+162;Melhoria;Usuário_87;Solicitação 162;Operações;Hardware;Notebook;Item C;Ana;Baixa;Médio;2026-01-24;2026-02-04;17,11;30,99;18,95;Fechado;Sim;3;4;Observação fictícia 162
+163;Melhoria;Usuário_8;Solicitação 163;TI;Relatório;Cadastro;Item C;João;Baixa;Médio;2025-03-29;2025-04-12;22;52,22;42,93;Em Andamento;Não;4;2;Observação fictícia 163
+164;Requisição;Usuário_37;Solicitação 164;Compras;Hardware;Rede;Item D;Ana;Alta;Médio;2025-09-20;2025-09-27;20,65;41,35;6,11;Aberto;Não;1;3;Observação fictícia 164
+165;Requisição;Usuário_109;Solicitação 165;Qualidade;Relatório;Notebook;Item C;Marina;Crítica;Médio;2025-05-14;2025-05-27;20,27;66,52;11,64;Resolvido;Sim;2;4;Observação fictícia 165
+166;Melhoria;Usuário_23;Solicitação 166;Operações;Processo;Cadastro;Item D;Pedro;Crítica;Alto;2025-03-24;2025-03-26;21,19;4,93;6,21;Resolvido;Sim;4;1;Observação fictícia 166
+167;Requisição;Usuário_65;Solicitação 167;RH;Acesso;Notebook;Item D;Julia;Baixa;Baixo;2025-08-09;2025-08-26;20,86;5,89;31,21;Aberto;Não;4;1;Observação fictícia 167
+168;Melhoria;Usuário_12;Solicitação 168;Operações;Hardware;Notebook;Item A;Pedro;Média;Médio;2025-08-26;2025-08-30;14,15;56,41;43,25;Fechado;Sim;3;2;Observação fictícia 168
+169;Dúvida;Usuário_56;Solicitação 169;Qualidade;Relatório;Notebook;Item B;Carlos;Crítica;Médio;2026-01-10;2026-01-10;15,68;39,82;21,11;Resolvido;Sim;3;3;Observação fictícia 169
+170;Requisição;Usuário_15;Solicitação 170;Financeiro;Processo;Power BI;Item B;Pedro;Alta;Médio;2025-02-08;2025-02-21;1,22;6,78;24,93;Resolvido;Sim;5;1;Observação fictícia 170
+171;Incidente;Usuário_78;Solicitação 171;Logística;Relatório;Rede;Item C;Ana;Crítica;Alto;2026-01-20;2026-01-24;19,54;66,19;16,54;Fechado;Sim;1;4;Observação fictícia 171
+172;Requisição;Usuário_89;Solicitação 172;RH;Processo;Cadastro;Item C;Carlos;Baixa;Alto;2025-07-24;2025-07-29;19,94;23,45;13,07;Aberto;Não;2;5;Observação fictícia 172
+173;Dúvida;Usuário_79;Solicitação 173;Compras;Acesso;Cadastro;Item B;João;Crítica;Baixo;2025-10-12;2025-10-20;13,89;40,11;21,21;Resolvido;Sim;2;1;Observação fictícia 173
+174;Melhoria;Usuário_78;Solicitação 174;TI;Sistema;ERP;Item C;João;Alta;Médio;2025-11-25;2025-12-15;19,55;23,78;39,41;Resolvido;Sim;5;1;Observação fictícia 174
+175;Melhoria;Usuário_101;Solicitação 175;Operações;Sistema;Notebook;Item A;Pedro;Baixa;Baixo;2025-05-24;2025-05-24;22,58;54,22;18,41;Fechado;Sim;4;1;Observação fictícia 175
+176;Melhoria;Usuário_6;Solicitação 176;Compras;Sistema;Rede;Item A;Pedro;Crítica;Baixo;2026-01-20;2026-02-07;15,09;27,78;18,82;Aberto;Não;3;4;Observação fictícia 176
+177;Melhoria;Usuário_93;Solicitação 177;RH;Relatório;Power BI;Item C;Marina;Baixa;Médio;2026-05-02;2026-05-16;15,92;11,21;27,28;Em Andamento;Não;3;1;Observação fictícia 177
+178;Dúvida;Usuário_110;Solicitação 178;Compras;Relatório;Cadastro;Item A;Marina;Alta;Médio;2025-05-03;2025-05-15;8,76;11,11;35,36;Em Andamento;Não;4;2;Observação fictícia 178
+179;Requisição;Usuário_39;Solicitação 179;Qualidade;Hardware;Rede;Item D;Carlos;Média;Médio;2025-04-23;2025-05-13;18,6;54,87;24,62;Em Andamento;Não;3;5;Observação fictícia 179
+180;Melhoria;Usuário_85;Solicitação 180;Qualidade;Acesso;Notebook;Item D;Ana;Média;Médio;2025-07-18;2025-07-21;5,71;21,16;29,61;Resolvido;Sim;1;1;Observação fictícia 180
+181;Melhoria;Usuário_31;Solicitação 181;RH;Acesso;Power BI;Item C;Pedro;Média;Médio;2026-04-29;2026-05-19;4,94;5,2;35,58;Aberto;Não;1;3;Observação fictícia 181
+182;Requisição;Usuário_5;Solicitação 182;Financeiro;Relatório;ERP;Item D;Julia;Crítica;Alto;2025-08-28;2025-09-11;16,02;53,27;47,71;Em Andamento;Não;3;2;Observação fictícia 182
+183;Melhoria;Usuário_32;Solicitação 183;Compras;Hardware;Power BI;Item D;Ana;Alta;Médio;2025-01-24;2025-02-04;6,12;22,07;8,9;Resolvido;Sim;5;2;Observação fictícia 183
+184;Requisição;Usuário_98;Solicitação 184;Operações;Relatório;Cadastro;Item C;Pedro;Alta;Alto;2025-12-17;2025-12-23;11,48;35,16;37;Resolvido;Sim;3;4;Observação fictícia 184
+185;Dúvida;Usuário_28;Solicitação 185;Financeiro;Hardware;Notebook;Item C;Carlos;Média;Médio;2025-08-18;2025-08-20;0,78;61,36;16,21;Resolvido;Sim;4;2;Observação fictícia 185
+186;Melhoria;Usuário_37;Solicitação 186;Compras;Sistema;ERP;Item C;João;Média;Baixo;2025-12-10;2025-12-26;5,95;3,4;21,74;Aberto;Não;2;4;Observação fictícia 186
+187;Incidente;Usuário_12;Solicitação 187;Qualidade;Processo;Cadastro;Item B;Ana;Média;Baixo;2026-02-15;2026-03-01;14,52;61,94;12,71;Em Andamento;Não;4;4;Observação fictícia 187
+188;Incidente;Usuário_54;Solicitação 188;Logística;Sistema;Power BI;Item C;João;Crítica;Baixo;2025-01-14;2025-01-29;3,49;21,08;35,98;Aberto;Não;3;1;Observação fictícia 188
+189;Melhoria;Usuário_34;Solicitação 189;Financeiro;Acesso;Power BI;Item D;Julia;Crítica;Alto;2026-03-27;2026-03-30;4,73;65,23;3,8;Fechado;Sim;1;1;Observação fictícia 189
+190;Requisição;Usuário_36;Solicitação 190;RH;Relatório;Notebook;Item B;Ana;Média;Baixo;2026-01-10;2026-01-17;9,86;30,95;20,72;Resolvido;Sim;4;5;Observação fictícia 190
+191;Requisição;Usuário_79;Solicitação 191;Financeiro;Hardware;ERP;Item B;Pedro;Média;Alto;2025-03-07;2025-03-12;4,19;29,66;25,55;Resolvido;Sim;4;4;Observação fictícia 191
+192;Dúvida;Usuário_47;Solicitação 192;Compras;Processo;ERP;Item C;Marina;Crítica;Médio;2026-01-14;2026-01-29;3,75;17,33;32,8;Aberto;Não;3;3;Observação fictícia 192
+193;Melhoria;Usuário_30;Solicitação 193;Compras;Sistema;Cadastro;Item B;Julia;Alta;Baixo;2025-12-20;2026-01-07;11,91;21,75;2,64;Resolvido;Sim;3;4;Observação fictícia 193
+194;Requisição;Usuário_13;Solicitação 194;Financeiro;Processo;Notebook;Item C;Julia;Média;Baixo;2026-01-07;2026-01-26;20,91;42,57;40,9;Resolvido;Sim;2;5;Observação fictícia 194
+195;Dúvida;Usuário_112;Solicitação 195;TI;Sistema;Rede;Item B;Marina;Alta;Baixo;2025-03-15;2025-03-21;19,13;33,83;31;Aberto;Não;1;4;Observação fictícia 195
+196;Melhoria;Usuário_37;Solicitação 196;Operações;Acesso;Notebook;Item C;Ana;Baixa;Baixo;2025-12-01;2025-12-21;20,56;17,16;42,14;Aberto;Não;2;5;Observação fictícia 196
+197;Requisição;Usuário_101;Solicitação 197;Logística;Acesso;Notebook;Item D;Carlos;Crítica;Médio;2026-02-06;2026-02-16;21,74;65,04;21,17;Em Andamento;Não;1;3;Observação fictícia 197
+198;Requisição;Usuário_94;Solicitação 198;TI;Relatório;Power BI;Item D;João;Alta;Baixo;2025-08-03;2025-08-18;9,99;0,7;29,71;Aberto;Não;3;5;Observação fictícia 198
+199;Incidente;Usuário_117;Solicitação 199;TI;Hardware;Cadastro;Item D;João;Crítica;Médio;2026-01-02;2026-01-04;21,37;45,13;1,64;Resolvido;Sim;1;3;Observação fictícia 199
+200;Melhoria;Usuário_26;Solicitação 200;Qualidade;Sistema;Cadastro;Item D;Pedro;Baixa;Baixo;2025-03-26;2025-04-09;19,18;66,15;14,05;Resolvido;Sim;2;2;Observação fictícia 200
+201;Melhoria;Usuário_41;Solicitação 201;Logística;Hardware;Power BI;Item C;Carlos;Crítica;Alto;2025-07-23;2025-07-27;0,63;2,02;16,82;Em Andamento;Não;3;1;Observação fictícia 201
+202;Melhoria;Usuário_13;Solicitação 202;Financeiro;Processo;Notebook;Item B;Carlos;Baixa;Médio;2026-03-01;2026-03-06;15,37;27,72;14,49;Fechado;Sim;5;1;Observação fictícia 202
+203;Melhoria;Usuário_117;Solicitação 203;RH;Sistema;Power BI;Item D;Ana;Média;Alto;2025-05-13;2025-05-17;3,86;30,67;26,34;Aberto;Não;1;1;Observação fictícia 203
+204;Requisição;Usuário_98;Solicitação 204;Operações;Hardware;Power BI;Item A;Pedro;Crítica;Baixo;2025-04-07;2025-04-26;8,47;14,04;10,11;Em Andamento;Não;1;2;Observação fictícia 204
+205;Dúvida;Usuário_4;Solicitação 205;TI;Processo;Rede;Item A;João;Alta;Alto;2026-03-27;2026-04-06;0,62;9,59;30,81;Em Andamento;Não;5;5;Observação fictícia 205
+206;Incidente;Usuário_118;Solicitação 206;Financeiro;Acesso;Cadastro;Item B;Carlos;Alta;Médio;2025-08-12;2025-08-21;10,22;60,73;46,61;Em Andamento;Não;1;2;Observação fictícia 206
+207;Requisição;Usuário_73;Solicitação 207;Financeiro;Processo;Cadastro;Item B;João;Baixa;Baixo;2025-01-30;2025-02-19;18,46;18,62;3,58;Em Andamento;Não;2;4;Observação fictícia 207
+208;Dúvida;Usuário_20;Solicitação 208;TI;Processo;ERP;Item C;Marina;Alta;Alto;2025-10-23;2025-11-11;3,49;47,29;6,49;Fechado;Sim;2;1;Observação fictícia 208
+209;Dúvida;Usuário_38;Solicitação 209;Qualidade;Relatório;Notebook;Item B;João;Baixa;Médio;2026-03-23;2026-04-07;5,34;12,02;10,95;Resolvido;Sim;5;1;Observação fictícia 209
+210;Incidente;Usuário_32;Solicitação 210;Logística;Acesso;Notebook;Item B;Julia;Alta;Médio;2026-02-09;2026-02-15;19,26;9,34;39,05;Fechado;Sim;5;4;Observação fictícia 210
+211;Melhoria;Usuário_112;Solicitação 211;RH;Sistema;Rede;Item D;João;Alta;Baixo;2025-05-23;2025-06-12;20,04;9,89;11,31;Fechado;Sim;4;3;Observação fictícia 211
+212;Requisição;Usuário_24;Solicitação 212;Qualidade;Acesso;Rede;Item D;Marina;Crítica;Alto;2025-04-08;2025-04-20;10,5;35,7;28,84;Resolvido;Sim;3;3;Observação fictícia 212
+213;Melhoria;Usuário_77;Solicitação 213;Logística;Hardware;Power BI;Item A;Carlos;Alta;Alto;2025-01-24;2025-02-03;8,53;4,01;20,55;Aberto;Não;3;4;Observação fictícia 213
+214;Incidente;Usuário_38;Solicitação 214;Compras;Sistema;ERP;Item B;Carlos;Crítica;Baixo;2025-08-27;2025-08-27;19,5;9,96;8,09;Aberto;Não;2;1;Observação fictícia 214
+215;Melhoria;Usuário_57;Solicitação 215;Compras;Acesso;Power BI;Item A;Marina;Crítica;Médio;2025-12-29;2026-01-05;23,42;65,07;17,2;Resolvido;Sim;3;3;Observação fictícia 215
+216;Melhoria;Usuário_85;Solicitação 216;TI;Sistema;ERP;Item C;Pedro;Baixa;Médio;2026-04-20;2026-04-26;14,25;63,23;5,58;Em Andamento;Não;4;2;Observação fictícia 216
+217;Melhoria;Usuário_85;Solicitação 217;RH;Relatório;ERP;Item A;Ana;Crítica;Alto;2025-05-27;2025-05-31;17,55;50,21;31,28;Fechado;Sim;5;3;Observação fictícia 217
+218;Dúvida;Usuário_108;Solicitação 218;Logística;Relatório;Power BI;Item C;João;Crítica;Médio;2025-08-14;2025-08-15;2,65;30,36;8,38;Fechado;Sim;5;5;Observação fictícia 218
+219;Melhoria;Usuário_8;Solicitação 219;Operações;Hardware;Cadastro;Item D;Pedro;Média;Alto;2025-05-23;2025-06-11;5,62;37,06;20,38;Em Andamento;Não;1;2;Observação fictícia 219
+220;Dúvida;Usuário_79;Solicitação 220;TI;Hardware;Rede;Item B;Ana;Crítica;Médio;2026-03-02;2026-03-06;14,96;13,73;30,65;Em Andamento;Não;4;5;Observação fictícia 220
+221;Melhoria;Usuário_21;Solicitação 221;Operações;Hardware;Rede;Item D;Pedro;Alta;Alto;2025-05-26;2025-06-13;5,08;55;5,18;Resolvido;Sim;1;2;Observação fictícia 221
+222;Requisição;Usuário_55;Solicitação 222;TI;Acesso;Notebook;Item C;Julia;Média;Médio;2026-05-08;2026-05-18;17,2;41,49;39,19;Aberto;Não;3;2;Observação fictícia 222
+223;Dúvida;Usuário_27;Solicitação 223;RH;Acesso;Cadastro;Item D;Pedro;Média;Alto;2025-06-14;2025-07-01;21,47;22,91;41,49;Fechado;Sim;3;5;Observação fictícia 223
+224;Dúvida;Usuário_27;Solicitação 224;Compras;Acesso;ERP;Item D;João;Média;Baixo;2025-07-28;2025-08-11;0,55;66,53;31,59;Resolvido;Sim;4;4;Observação fictícia 224
+225;Dúvida;Usuário_62;Solicitação 225;Qualidade;Acesso;Cadastro;Item C;Carlos;Baixa;Alto;2026-03-26;2026-04-05;11,4;55,11;40,73;Fechado;Sim;2;3;Observação fictícia 225
+226;Dúvida;Usuário_74;Solicitação 226;Financeiro;Relatório;Power BI;Item A;João;Crítica;Médio;2025-07-05;2025-07-17;17,05;0,78;1,57;Resolvido;Sim;5;4;Observação fictícia 226
+227;Melhoria;Usuário_35;Solicitação 227;Qualidade;Processo;Power BI;Item A;Marina;Alta;Alto;2025-01-23;2025-01-29;12,15;57,89;16,02;Aberto;Não;1;4;Observação fictícia 227
+228;Requisição;Usuário_75;Solicitação 228;TI;Sistema;ERP;Item C;Julia;Média;Alto;2025-04-18;2025-04-22;15,23;10,97;45,82;Em Andamento;Não;5;5;Observação fictícia 228
+229;Incidente;Usuário_41;Solicitação 229;Logística;Acesso;Cadastro;Item C;Ana;Crítica;Médio;2025-04-14;2025-04-29;3,16;68,48;17,08;Resolvido;Sim;1;5;Observação fictícia 229
+230;Requisição;Usuário_25;Solicitação 230;RH;Relatório;Cadastro;Item C;João;Crítica;Médio;2025-05-13;2025-05-19;9,14;63,27;17,24;Fechado;Sim;4;5;Observação fictícia 230
+231;Incidente;Usuário_92;Solicitação 231;Logística;Processo;ERP;Item C;Julia;Crítica;Médio;2026-03-21;2026-04-10;16,14;2,64;37,43;Aberto;Não;4;5;Observação fictícia 231
+232;Incidente;Usuário_22;Solicitação 232;TI;Sistema;Power BI;Item A;Marina;Crítica;Alto;2025-09-27;2025-10-15;3,77;35,13;16,85;Resolvido;Sim;5;1;Observação fictícia 232
+233;Requisição;Usuário_108;Solicitação 233;Operações;Sistema;ERP;Item D;João;Média;Baixo;2025-02-04;2025-02-20;7,86;8,76;4,43;Resolvido;Sim;2;1;Observação fictícia 233
+234;Melhoria;Usuário_78;Solicitação 234;Qualidade;Acesso;Rede;Item C;Ana;Alta;Médio;2026-03-23;2026-04-12;3,58;62,64;36,28;Fechado;Sim;4;5;Observação fictícia 234
+235;Requisição;Usuário_115;Solicitação 235;Qualidade;Processo;Cadastro;Item D;Julia;Crítica;Médio;2026-03-01;2026-03-07;12,01;37,38;44,87;Em Andamento;Não;3;4;Observação fictícia 235
+236;Dúvida;Usuário_80;Solicitação 236;Qualidade;Hardware;Rede;Item A;Marina;Baixa;Alto;2025-03-18;2025-03-18;10,18;1,57;17,33;Em Andamento;Não;3;2;Observação fictícia 236
+237;Melhoria;Usuário_36;Solicitação 237;Logística;Hardware;Cadastro;Item D;Pedro;Crítica;Baixo;2026-04-19;2026-04-30;5,41;65,81;6,45;Resolvido;Sim;4;1;Observação fictícia 237
+238;Dúvida;Usuário_54;Solicitação 238;Operações;Processo;Rede;Item A;Julia;Alta;Médio;2025-05-10;2025-05-10;1,75;14,91;18,78;Em Andamento;Não;4;2;Observação fictícia 238
+239;Incidente;Usuário_81;Solicitação 239;Logística;Relatório;Notebook;Item A;Carlos;Alta;Baixo;2026-04-15;2026-04-25;23,25;41,07;20,84;Aberto;Não;5;2;Observação fictícia 239
+240;Requisição;Usuário_65;Solicitação 240;Logística;Relatório;Power BI;Item B;Ana;Média;Médio;2025-05-21;2025-06-10;6,13;8,92;23,8;Fechado;Sim;3;5;Observação fictícia 240
+241;Incidente;Usuário_6;Solicitação 241;Operações;Relatório;ERP;Item C;João;Média;Baixo;2025-07-04;2025-07-05;21,27;49,45;16,23;Resolvido;Sim;5;1;Observação fictícia 241
+242;Incidente;Usuário_42;Solicitação 242;TI;Relatório;Rede;Item A;Julia;Baixa;Baixo;2025-04-23;2025-05-12;4,31;47,84;7,05;Em Andamento;Não;3;5;Observação fictícia 242
+243;Incidente;Usuário_60;Solicitação 243;Compras;Processo;Power BI;Item D;Pedro;Média;Médio;2025-03-14;2025-04-02;2,89;27,16;41,09;Resolvido;Sim;3;2;Observação fictícia 243
+244;Incidente;Usuário_37;Solicitação 244;TI;Processo;Power BI;Item D;Pedro;Média;Médio;2025-08-21;2025-09-09;21,29;33,43;28,51;Fechado;Sim;1;3;Observação fictícia 244
+245;Melhoria;Usuário_83;Solicitação 245;Operações;Hardware;ERP;Item A;João;Alta;Baixo;2025-10-10;2025-10-24;14,98;25,15;29,73;Resolvido;Sim;2;3;Observação fictícia 245
+246;Melhoria;Usuário_53;Solicitação 246;Financeiro;Processo;ERP;Item A;Ana;Crítica;Médio;2025-07-10;2025-07-25;18,78;54,98;35,21;Fechado;Sim;3;3;Observação fictícia 246
+247;Melhoria;Usuário_54;Solicitação 247;Financeiro;Sistema;ERP;Item A;Julia;Crítica;Alto;2025-10-25;2025-11-04;20,31;26,46;22,03;Fechado;Sim;1;1;Observação fictícia 247
+248;Melhoria;Usuário_58;Solicitação 248;Financeiro;Sistema;Power BI;Item B;João;Crítica;Baixo;2026-02-12;2026-03-03;19,42;22,24;43,78;Em Andamento;Não;2;1;Observação fictícia 248
+249;Melhoria;Usuário_66;Solicitação 249;Operações;Acesso;Cadastro;Item A;Julia;Baixa;Médio;2026-03-03;2026-03-17;2,15;39,96;36,24;Em Andamento;Não;3;2;Observação fictícia 249
+250;Incidente;Usuário_33;Solicitação 250;Financeiro;Relatório;Power BI;Item D;João;Crítica;Baixo;2025-01-05;2025-01-15;17,22;42,57;44,16;Resolvido;Sim;4;1;Observação fictícia 250
+251;Melhoria;Usuário_39;Solicitação 251;TI;Hardware;ERP;Item A;Ana;Baixa;Baixo;2025-01-21;2025-01-28;1,88;19,92;23,89;Em Andamento;Não;1;2;Observação fictícia 251
+252;Dúvida;Usuário_31;Solicitação 252;Operações;Processo;Power BI;Item D;Julia;Média;Baixo;2025-06-14;2025-06-22;4,58;3,54;12,02;Em Andamento;Não;5;5;Observação fictícia 252
+253;Requisição;Usuário_11;Solicitação 253;Financeiro;Sistema;Notebook;Item C;Julia;Média;Baixo;2026-02-26;2026-03-09;5,2;62,89;44,27;Fechado;Sim;5;3;Observação fictícia 253
+254;Melhoria;Usuário_112;Solicitação 254;Compras;Acesso;ERP;Item C;Julia;Média;Alto;2025-05-22;2025-06-05;13,51;44,86;30,8;Fechado;Sim;4;4;Observação fictícia 254
+255;Dúvida;Usuário_64;Solicitação 255;Logística;Sistema;Notebook;Item D;Julia;Baixa;Médio;2025-12-10;2025-12-26;16,09;1,3;25,65;Resolvido;Sim;3;4;Observação fictícia 255
+256;Dúvida;Usuário_21;Solicitação 256;Qualidade;Sistema;Notebook;Item D;João;Crítica;Alto;2025-03-22;2025-04-02;4,44;33,73;25,22;Em Andamento;Não;4;5;Observação fictícia 256
+257;Requisição;Usuário_109;Solicitação 257;Operações;Hardware;Power BI;Item B;Marina;Crítica;Baixo;2025-01-08;2025-01-26;20,2;21,82;43,58;Aberto;Não;3;2;Observação fictícia 257
+258;Incidente;Usuário_94;Solicitação 258;TI;Hardware;Cadastro;Item A;João;Baixa;Médio;2025-05-22;2025-05-28;5,63;41,54;33,28;Resolvido;Sim;3;1;Observação fictícia 258
+259;Requisição;Usuário_8;Solicitação 259;Financeiro;Sistema;Power BI;Item A;Pedro;Baixa;Alto;2025-12-11;2025-12-31;5,1;8,92;20,18;Fechado;Sim;1;2;Observação fictícia 259
+260;Dúvida;Usuário_3;Solicitação 260;TI;Processo;Notebook;Item C;Julia;Crítica;Médio;2026-05-07;2026-05-18;17,41;33,13;38,26;Fechado;Sim;1;5;Observação fictícia 260
+261;Requisição;Usuário_84;Solicitação 261;Compras;Processo;ERP;Item C;Pedro;Crítica;Alto;2026-05-16;2026-05-28;0,68;45,3;21,17;Fechado;Sim;2;2;Observação fictícia 261
+262;Incidente;Usuário_29;Solicitação 262;Compras;Sistema;Cadastro;Item B;João;Crítica;Médio;2025-02-20;2025-02-24;2,2;20,79;19,65;Aberto;Não;5;4;Observação fictícia 262
+263;Requisição;Usuário_102;Solicitação 263;Logística;Processo;ERP;Item B;Marina;Média;Baixo;2025-01-08;2025-01-20;13,09;32,54;20,29;Resolvido;Sim;4;5;Observação fictícia 263
+264;Melhoria;Usuário_16;Solicitação 264;Compras;Sistema;Notebook;Item C;Carlos;Média;Baixo;2026-04-01;2026-04-10;2,97;48,37;30,72;Fechado;Sim;4;1;Observação fictícia 264
+265;Requisição;Usuário_58;Solicitação 265;TI;Hardware;ERP;Item D;Ana;Crítica;Baixo;2026-05-06;2026-05-16;14,48;21,04;35,88;Em Andamento;Não;3;2;Observação fictícia 265
+266;Dúvida;Usuário_91;Solicitação 266;Compras;Hardware;Rede;Item D;Carlos;Crítica;Alto;2025-11-12;2025-11-25;15,92;65,58;8,05;Em Andamento;Não;5;3;Observação fictícia 266
+267;Requisição;Usuário_60;Solicitação 267;Financeiro;Processo;Cadastro;Item D;Carlos;Média;Baixo;2025-11-04;2025-11-21;11,97;37,93;2,92;Aberto;Não;1;3;Observação fictícia 267
+268;Requisição;Usuário_79;Solicitação 268;Logística;Acesso;Rede;Item D;Julia;Média;Baixo;2025-03-21;2025-03-24;20,4;37,76;47,94;Aberto;Não;2;2;Observação fictícia 268
+269;Requisição;Usuário_13;Solicitação 269;Logística;Processo;Rede;Item A;Carlos;Crítica;Alto;2025-02-27;2025-03-10;17,17;55,02;38,54;Aberto;Não;5;4;Observação fictícia 269
+270;Dúvida;Usuário_118;Solicitação 270;TI;Hardware;Power BI;Item B;João;Alta;Alto;2025-05-28;2025-06-17;7,6;8,8;13,47;Em Andamento;Não;2;1;Observação fictícia 270
+271;Incidente;Usuário_98;Solicitação 271;Operações;Sistema;Cadastro;Item B;Carlos;Alta;Médio;2025-05-16;2025-05-21;22,16;60,39;9,95;Aberto;Não;2;1;Observação fictícia 271
+272;Dúvida;Usuário_35;Solicitação 272;Financeiro;Sistema;ERP;Item C;Pedro;Média;Médio;2026-04-26;2026-05-11;16,46;44,36;12,68;Em Andamento;Não;4;4;Observação fictícia 272
+273;Dúvida;Usuário_97;Solicitação 273;RH;Processo;Cadastro;Item A;Pedro;Crítica;Médio;2026-01-07;2026-01-08;17,75;19,51;6,55;Fechado;Sim;4;5;Observação fictícia 273
+274;Melhoria;Usuário_58;Solicitação 274;Compras;Acesso;Power BI;Item C;João;Baixa;Baixo;2025-12-21;2025-12-27;18,15;70,67;46,55;Em Andamento;Não;5;1;Observação fictícia 274
+275;Incidente;Usuário_106;Solicitação 275;Logística;Sistema;Rede;Item C;Julia;Alta;Alto;2026-02-04;2026-02-21;19,73;45,63;2,41;Aberto;Não;1;4;Observação fictícia 275
+276;Incidente;Usuário_31;Solicitação 276;TI;Sistema;ERP;Item A;Carlos;Alta;Baixo;2025-10-06;2025-10-17;16,9;26,86;45,57;Resolvido;Sim;4;5;Observação fictícia 276
+277;Dúvida;Usuário_18;Solicitação 277;Operações;Hardware;Rede;Item D;João;Média;Baixo;2025-05-09;2025-05-15;12,19;8,47;6,91;Aberto;Não;3;1;Observação fictícia 277
+278;Dúvida;Usuário_55;Solicitação 278;Qualidade;Processo;Rede;Item A;Julia;Crítica;Baixo;2025-08-28;2025-09-07;13,68;48,99;28,62;Fechado;Sim;4;1;Observação fictícia 278
+279;Melhoria;Usuário_100;Solicitação 279;Financeiro;Acesso;Notebook;Item B;Marina;Alta;Alto;2026-01-07;2026-01-17;10,26;42,7;8,48;Aberto;Não;2;5;Observação fictícia 279
+280;Melhoria;Usuário_82;Solicitação 280;Financeiro;Processo;Notebook;Item A;Marina;Alta;Baixo;2025-01-08;2025-01-14;14,89;6,89;3,15;Em Andamento;Não;5;4;Observação fictícia 280
+281;Melhoria;Usuário_39;Solicitação 281;RH;Processo;Cadastro;Item D;Marina;Alta;Médio;2025-01-15;2025-01-17;15,7;4,37;0,73;Fechado;Sim;5;4;Observação fictícia 281
+282;Requisição;Usuário_110;Solicitação 282;RH;Acesso;Notebook;Item B;Pedro;Alta;Alto;2025-04-10;2025-04-26;1,64;53,66;22,6;Fechado;Sim;3;3;Observação fictícia 282
+283;Incidente;Usuário_106;Solicitação 283;Compras;Relatório;Power BI;Item C;Julia;Baixa;Alto;2025-09-11;2025-09-11;10,7;48,56;42,92;Fechado;Sim;1;4;Observação fictícia 283
+284;Dúvida;Usuário_96;Solicitação 284;Logística;Sistema;Notebook;Item C;Marina;Baixa;Alto;2025-06-10;2025-06-28;19,57;8,5;42,31;Resolvido;Sim;5;1;Observação fictícia 284
+285;Incidente;Usuário_65;Solicitação 285;Financeiro;Relatório;Cadastro;Item A;Julia;Alta;Médio;2026-05-08;2026-05-11;7,38;40,98;7,58;Em Andamento;Não;1;1;Observação fictícia 285
+286;Melhoria;Usuário_43;Solicitação 286;Compras;Relatório;Cadastro;Item B;Marina;Baixa;Baixo;2025-06-23;2025-07-11;7,89;71,36;31,27;Em Andamento;Não;5;3;Observação fictícia 286
+287;Requisição;Usuário_49;Solicitação 287;TI;Relatório;Rede;Item C;Pedro;Alta;Baixo;2025-10-15;2025-10-30;20,09;67,66;17,14;Resolvido;Sim;3;5;Observação fictícia 287
+288;Requisição;Usuário_21;Solicitação 288;Compras;Sistema;Cadastro;Item C;Carlos;Média;Médio;2025-09-03;2025-09-07;5,31;24,16;43,83;Em Andamento;Não;1;2;Observação fictícia 288
+289;Incidente;Usuário_62;Solicitação 289;Qualidade;Relatório;Notebook;Item C;Ana;Alta;Médio;2025-10-12;2025-10-22;13,68;57,7;29,98;Aberto;Não;4;3;Observação fictícia 289
+290;Incidente;Usuário_115;Solicitação 290;Qualidade;Relatório;ERP;Item B;Pedro;Baixa;Alto;2025-02-12;2025-02-12;3,29;65,17;3,47;Fechado;Sim;5;1;Observação fictícia 290
+291;Requisição;Usuário_114;Solicitação 291;TI;Processo;Rede;Item D;Carlos;Alta;Médio;2025-08-19;2025-08-21;15,02;13,7;23,74;Aberto;Não;4;2;Observação fictícia 291
+292;Melhoria;Usuário_70;Solicitação 292;Operações;Processo;ERP;Item C;Marina;Baixa;Médio;2025-11-13;2025-11-17;7,87;48,3;31,91;Aberto;Não;2;5;Observação fictícia 292
+293;Incidente;Usuário_41;Solicitação 293;Compras;Hardware;ERP;Item A;Marina;Crítica;Baixo;2025-02-07;2025-02-26;1,26;6,98;36,24;Resolvido;Sim;2;5;Observação fictícia 293
+294;Incidente;Usuário_52;Solicitação 294;Logística;Hardware;Notebook;Item A;Carlos;Crítica;Alto;2025-11-19;2025-12-05;12,92;61,09;34,7;Em Andamento;Não;5;1;Observação fictícia 294
+295;Incidente;Usuário_90;Solicitação 295;Financeiro;Acesso;ERP;Item C;Pedro;Crítica;Baixo;2025-09-13;2025-09-30;15,83;13,39;42,64;Fechado;Sim;5;4;Observação fictícia 295
+296;Dúvida;Usuário_41;Solicitação 296;Financeiro;Hardware;Power BI;Item B;Carlos;Média;Baixo;2025-07-22;2025-07-30;10,96;45,56;29,27;Resolvido;Sim;3;1;Observação fictícia 296
+297;Dúvida;Usuário_69;Solicitação 297;Operações;Relatório;ERP;Item C;Ana;Média;Alto;2026-01-16;2026-02-04;8,85;21,73;21,16;Resolvido;Sim;1;4;Observação fictícia 297
+298;Incidente;Usuário_83;Solicitação 298;Compras;Sistema;ERP;Item A;Carlos;Crítica;Alto;2025-10-18;2025-11-06;4,55;30,94;46,99;Fechado;Sim;3;3;Observação fictícia 298
+299;Melhoria;Usuário_69;Solicitação 299;Qualidade;Processo;Cadastro;Item D;Carlos;Média;Baixo;2025-03-21;2025-04-02;11,46;24,89;29,97;Fechado;Sim;5;1;Observação fictícia 299
+300;Requisição;Usuário_74;Solicitação 300;Logística;Processo;Rede;Item D;Julia;Alta;Médio;2025-02-10;2025-02-16;18,48;26,5;28,75;Aberto;Não;2;5;Observação fictícia 300
+301;Incidente;Usuário_33;Solicitação 301;Logística;Hardware;Cadastro;Item A;Julia;Alta;Médio;2025-01-06;2025-01-17;6,68;53,52;22,34;Em Andamento;Não;5;5;Observação fictícia 301
+302;Requisição;Usuário_108;Solicitação 302;TI;Acesso;Notebook;Item D;João;Crítica;Alto;2025-12-08;2025-12-22;22,59;69,87;38,56;Em Andamento;Não;3;1;Observação fictícia 302
+303;Requisição;Usuário_78;Solicitação 303;TI;Hardware;Rede;Item D;Marina;Crítica;Alto;2025-10-08;2025-10-14;13,44;35,39;32,2;Fechado;Sim;3;4;Observação fictícia 303
+304;Requisição;Usuário_12;Solicitação 304;TI;Sistema;Notebook;Item B;Julia;Baixa;Baixo;2026-01-05;2026-01-10;3,71;4,36;5,78;Aberto;Não;4;3;Observação fictícia 304
+305;Requisição;Usuário_97;Solicitação 305;Logística;Relatório;Notebook;Item D;Marina;Alta;Médio;2025-06-27;2025-07-11;11,08;21,36;35,7;Em Andamento;Não;4;4;Observação fictícia 305
+306;Requisição;Usuário_12;Solicitação 306;Compras;Hardware;Notebook;Item A;Julia;Alta;Alto;2025-06-18;2025-07-02;18,72;53,82;22,74;Fechado;Sim;5;3;Observação fictícia 306
+307;Requisição;Usuário_103;Solicitação 307;Compras;Sistema;Power BI;Item B;Ana;Alta;Baixo;2025-09-23;2025-10-13;2,6;8,24;14,25;Fechado;Sim;5;5;Observação fictícia 307
+308;Dúvida;Usuário_12;Solicitação 308;Qualidade;Acesso;Cadastro;Item C;Carlos;Baixa;Médio;2026-05-07;2026-05-27;1,15;59,62;6,12;Fechado;Sim;5;1;Observação fictícia 308
+309;Incidente;Usuário_22;Solicitação 309;Logística;Hardware;ERP;Item B;Julia;Baixa;Médio;2025-05-21;2025-06-08;23,38;10,86;34,88;Aberto;Não;5;4;Observação fictícia 309
+310;Incidente;Usuário_21;Solicitação 310;TI;Sistema;Rede;Item B;Julia;Média;Baixo;2026-02-03;2026-02-12;15;71,82;4,29;Em Andamento;Não;2;2;Observação fictícia 310
+311;Melhoria;Usuário_7;Solicitação 311;TI;Relatório;Notebook;Item B;João;Baixa;Baixo;2025-05-01;2025-05-03;9,09;4,08;18,31;Resolvido;Sim;3;5;Observação fictícia 311
+312;Incidente;Usuário_85;Solicitação 312;Operações;Hardware;ERP;Item A;Julia;Média;Alto;2025-09-01;2025-09-13;7,83;33,91;11,42;Aberto;Não;3;1;Observação fictícia 312
+313;Requisição;Usuário_48;Solicitação 313;Qualidade;Hardware;Power BI;Item C;João;Crítica;Baixo;2025-07-29;2025-08-10;5,82;13,98;44,77;Em Andamento;Não;4;2;Observação fictícia 313
+314;Dúvida;Usuário_43;Solicitação 314;RH;Relatório;Cadastro;Item D;Marina;Baixa;Baixo;2025-11-08;2025-11-24;3,99;39,13;7,95;Em Andamento;Não;1;1;Observação fictícia 314
+315;Incidente;Usuário_12;Solicitação 315;TI;Hardware;Power BI;Item D;Carlos;Média;Médio;2025-05-23;2025-06-03;6,99;16,19;41,94;Em Andamento;Não;3;5;Observação fictícia 315
+316;Incidente;Usuário_71;Solicitação 316;TI;Sistema;Rede;Item C;Julia;Crítica;Baixo;2026-01-19;2026-01-25;23,06;33,37;36,11;Aberto;Não;2;2;Observação fictícia 316
+317;Melhoria;Usuário_27;Solicitação 317;Financeiro;Processo;ERP;Item A;Ana;Média;Baixo;2026-03-07;2026-03-16;6,66;65,82;43,89;Em Andamento;Não;3;5;Observação fictícia 317
+318;Incidente;Usuário_51;Solicitação 318;Compras;Sistema;Cadastro;Item D;Ana;Baixa;Alto;2025-02-06;2025-02-07;14,23;56,15;28,95;Aberto;Não;3;3;Observação fictícia 318
+319;Melhoria;Usuário_98;Solicitação 319;Operações;Processo;Rede;Item A;Pedro;Crítica;Baixo;2026-05-03;2026-05-09;1,33;48,72;5,36;Aberto;Não;5;2;Observação fictícia 319
+320;Requisição;Usuário_61;Solicitação 320;Logística;Sistema;Rede;Item B;Carlos;Média;Alto;2025-06-04;2025-06-13;6,52;58,02;20,92;Resolvido;Sim;5;5;Observação fictícia 320
+321;Incidente;Usuário_114;Solicitação 321;TI;Sistema;ERP;Item B;João;Baixa;Baixo;2025-03-13;2025-03-27;19,65;58,8;12,2;Em Andamento;Não;3;2;Observação fictícia 321
+322;Melhoria;Usuário_87;Solicitação 322;Compras;Hardware;Notebook;Item B;Carlos;Baixa;Alto;2025-01-08;2025-01-20;5,08;25,66;12,47;Resolvido;Sim;4;4;Observação fictícia 322
+323;Melhoria;Usuário_72;Solicitação 323;TI;Sistema;Rede;Item C;Ana;Alta;Alto;2025-09-11;2025-09-29;3,45;16,63;32,94;Aberto;Não;2;4;Observação fictícia 323
+324;Melhoria;Usuário_56;Solicitação 324;TI;Relatório;Cadastro;Item C;Julia;Crítica;Médio;2025-09-22;2025-09-30;20,99;71,98;43,13;Fechado;Sim;4;1;Observação fictícia 324
+325;Dúvida;Usuário_60;Solicitação 325;Logística;Relatório;Cadastro;Item D;Julia;Crítica;Alto;2025-02-15;2025-03-03;20,72;52,07;21,64;Aberto;Não;1;3;Observação fictícia 325
+326;Incidente;Usuário_26;Solicitação 326;Qualidade;Acesso;Cadastro;Item D;Carlos;Crítica;Baixo;2025-08-28;2025-09-08;0,72;25,65;28,84;Resolvido;Sim;4;2;Observação fictícia 326
+327;Melhoria;Usuário_11;Solicitação 327;Financeiro;Processo;Cadastro;Item B;Carlos;Crítica;Alto;2025-12-19;2026-01-06;7,18;19,51;3,73;Aberto;Não;3;4;Observação fictícia 327
+328;Dúvida;Usuário_85;Solicitação 328;TI;Processo;Notebook;Item C;Julia;Alta;Médio;2025-11-08;2025-11-28;15,46;28,44;30,18;Fechado;Sim;2;5;Observação fictícia 328
+329;Incidente;Usuário_14;Solicitação 329;TI;Relatório;ERP;Item C;Julia;Alta;Alto;2025-10-17;2025-11-05;16,24;39,78;38,24;Fechado;Sim;5;4;Observação fictícia 329
+330;Dúvida;Usuário_31;Solicitação 330;RH;Processo;Power BI;Item A;Carlos;Baixa;Baixo;2025-07-04;2025-07-16;20,19;68,51;29,35;Em Andamento;Não;1;5;Observação fictícia 330
+331;Incidente;Usuário_39;Solicitação 331;Compras;Sistema;ERP;Item D;Julia;Baixa;Baixo;2026-03-09;2026-03-16;4,23;13,54;31,27;Em Andamento;Não;4;4;Observação fictícia 331
+332;Dúvida;Usuário_61;Solicitação 332;Operações;Relatório;Notebook;Item A;Pedro;Baixa;Alto;2025-06-06;2025-06-26;14,93;9,72;0,64;Aberto;Não;3;4;Observação fictícia 332
+333;Requisição;Usuário_68;Solicitação 333;Logística;Acesso;Rede;Item B;Ana;Alta;Alto;2026-01-06;2026-01-23;1,82;68,91;29,27;Resolvido;Sim;4;2;Observação fictícia 333
+334;Requisição;Usuário_100;Solicitação 334;Logística;Acesso;Power BI;Item B;Ana;Alta;Baixo;2025-01-17;2025-01-23;19,49;24,72;19,82;Resolvido;Sim;4;4;Observação fictícia 334
+335;Incidente;Usuário_75;Solicitação 335;Logística;Hardware;ERP;Item B;Ana;Baixa;Médio;2025-03-09;2025-03-25;13,5;34,14;47,56;Resolvido;Sim;4;2;Observação fictícia 335
+336;Dúvida;Usuário_19;Solicitação 336;TI;Hardware;Cadastro;Item B;João;Alta;Baixo;2025-05-04;2025-05-16;3,37;23,88;0,72;Resolvido;Sim;4;2;Observação fictícia 336
+337;Requisição;Usuário_71;Solicitação 337;Financeiro;Acesso;Power BI;Item D;Ana;Crítica;Médio;2025-08-16;2025-08-29;13,14;23,06;12,79;Resolvido;Sim;2;2;Observação fictícia 337
+338;Melhoria;Usuário_96;Solicitação 338;Qualidade;Hardware;Rede;Item A;Marina;Alta;Baixo;2025-10-01;2025-10-17;20,34;58,87;8,26;Aberto;Não;1;5;Observação fictícia 338
+339;Incidente;Usuário_57;Solicitação 339;TI;Sistema;Notebook;Item C;Pedro;Média;Alto;2026-04-22;2026-04-28;3,89;48,84;34,33;Em Andamento;Não;4;1;Observação fictícia 339
+340;Melhoria;Usuário_51;Solicitação 340;Logística;Sistema;Rede;Item D;Carlos;Baixa;Baixo;2025-08-03;2025-08-20;14,02;5,94;16,21;Fechado;Sim;5;4;Observação fictícia 340
+341;Melhoria;Usuário_70;Solicitação 341;Logística;Hardware;Notebook;Item D;Marina;Alta;Alto;2025-12-04;2025-12-11;19,91;13,78;40,56;Em Andamento;Não;3;5;Observação fictícia 341
+342;Dúvida;Usuário_113;Solicitação 342;RH;Processo;Cadastro;Item C;Ana;Média;Médio;2025-01-15;2025-02-01;21,59;10,43;40,42;Aberto;Não;2;2;Observação fictícia 342
+343;Melhoria;Usuário_21;Solicitação 343;RH;Hardware;ERP;Item C;Julia;Média;Alto;2025-09-08;2025-09-26;23,93;43,31;17,35;Aberto;Não;5;2;Observação fictícia 343
+344;Requisição;Usuário_85;Solicitação 344;Financeiro;Processo;Notebook;Item B;Ana;Média;Médio;2025-02-16;2025-03-04;15,37;18,12;35,31;Aberto;Não;3;1;Observação fictícia 344
+345;Incidente;Usuário_118;Solicitação 345;RH;Sistema;Cadastro;Item B;Marina;Baixa;Baixo;2025-12-09;2025-12-22;16,53;16,21;19,22;Em Andamento;Não;1;5;Observação fictícia 345
+346;Melhoria;Usuário_90;Solicitação 346;RH;Acesso;Power BI;Item D;Pedro;Alta;Médio;2025-05-03;2025-05-06;8,32;59,67;39,24;Fechado;Sim;5;5;Observação fictícia 346
+347;Requisição;Usuário_108;Solicitação 347;Qualidade;Hardware;Notebook;Item B;Ana;Crítica;Médio;2026-01-22;2026-02-07;12,24;70;24,24;Fechado;Sim;3;2;Observação fictícia 347
+348;Melhoria;Usuário_99;Solicitação 348;Qualidade;Sistema;Rede;Item D;Carlos;Crítica;Alto;2025-11-10;2025-11-29;6,97;63,27;23,54;Em Andamento;Não;3;2;Observação fictícia 348
+349;Dúvida;Usuário_111;Solicitação 349;TI;Relatório;Cadastro;Item C;João;Alta;Médio;2025-03-13;2025-03-25;13,04;37,35;25,51;Aberto;Não;2;1;Observação fictícia 349
+350;Incidente;Usuário_9;Solicitação 350;Financeiro;Processo;Cadastro;Item C;Julia;Alta;Alto;2026-03-29;2026-04-15;23,33;40,77;19,35;Aberto;Não;5;5;Observação fictícia 350
+351;Requisição;Usuário_107;Solicitação 351;RH;Sistema;Cadastro;Item D;Ana;Alta;Alto;2025-07-30;2025-08-12;11,64;5,36;24,39;Aberto;Não;1;4;Observação fictícia 351
+352;Melhoria;Usuário_62;Solicitação 352;Operações;Acesso;Notebook;Item D;João;Alta;Alto;2025-02-28;2025-03-13;9,56;21,42;22,73;Em Andamento;Não;4;5;Observação fictícia 352
+353;Requisição;Usuário_32;Solicitação 353;Logística;Acesso;Rede;Item B;Pedro;Baixa;Baixo;2025-09-16;2025-10-05;16;22,26;38,94;Aberto;Não;2;2;Observação fictícia 353
+354;Incidente;Usuário_73;Solicitação 354;TI;Hardware;Cadastro;Item D;Pedro;Baixa;Baixo;2025-01-05;2025-01-20;16,35;24,55;42,28;Aberto;Não;5;1;Observação fictícia 354
+355;Melhoria;Usuário_62;Solicitação 355;Compras;Processo;Rede;Item C;Pedro;Média;Médio;2025-05-06;2025-05-11;11,53;34,01;32,58;Fechado;Sim;4;1;Observação fictícia 355
+356;Melhoria;Usuário_20;Solicitação 356;TI;Processo;Power BI;Item B;Ana;Alta;Baixo;2025-11-10;2025-11-19;16,37;22,37;8,09;Resolvido;Sim;4;5;Observação fictícia 356
+357;Requisição;Usuário_9;Solicitação 357;RH;Relatório;Power BI;Item C;Carlos;Baixa;Médio;2026-01-06;2026-01-20;0,84;9,97;32,85;Aberto;Não;1;1;Observação fictícia 357
+358;Requisição;Usuário_80;Solicitação 358;RH;Acesso;ERP;Item A;Pedro;Baixa;Alto;2025-09-04;2025-09-18;23,24;3,39;4,83;Aberto;Não;4;5;Observação fictícia 358
+359;Dúvida;Usuário_117;Solicitação 359;TI;Acesso;Power BI;Item C;Carlos;Alta;Alto;2025-07-16;2025-07-25;21,3;25,35;24,3;Resolvido;Sim;5;5;Observação fictícia 359
+360;Incidente;Usuário_93;Solicitação 360;TI;Sistema;Notebook;Item D;Marina;Alta;Alto;2025-12-07;2025-12-09;2,29;23,59;23,05;Resolvido;Sim;2;2;Observação fictícia 360
+361;Requisição;Usuário_67;Solicitação 361;Financeiro;Relatório;Cadastro;Item C;Pedro;Alta;Alto;2026-01-25;2026-02-02;23,66;1,14;46,19;Em Andamento;Não;3;5;Observação fictícia 361
+362;Melhoria;Usuário_17;Solicitação 362;RH;Sistema;ERP;Item A;Julia;Crítica;Médio;2025-03-09;2025-03-25;10,75;14,48;13,02;Fechado;Sim;5;2;Observação fictícia 362
+363;Incidente;Usuário_39;Solicitação 363;Qualidade;Acesso;ERP;Item C;Marina;Baixa;Alto;2025-03-14;2025-03-17;15,16;32,36;15,2;Resolvido;Sim;5;4;Observação fictícia 363
+364;Melhoria;Usuário_113;Solicitação 364;TI;Processo;Notebook;Item B;Pedro;Alta;Alto;2025-10-21;2025-10-21;14,39;28,21;13,54;Em Andamento;Não;3;4;Observação fictícia 364
+365;Requisição;Usuário_15;Solicitação 365;Financeiro;Acesso;Notebook;Item A;Carlos;Baixa;Médio;2025-01-10;2025-01-10;7,06;55,75;5,82;Resolvido;Sim;5;3;Observação fictícia 365
+366;Incidente;Usuário_76;Solicitação 366;Operações;Processo;Cadastro;Item B;João;Média;Alto;2025-11-06;2025-11-19;7,55;8,89;9,3;Resolvido;Sim;4;3;Observação fictícia 366
+367;Requisição;Usuário_90;Solicitação 367;Logística;Sistema;Notebook;Item A;Pedro;Crítica;Médio;2025-01-24;2025-01-26;15,35;62,52;11,93;Fechado;Sim;3;3;Observação fictícia 367
+368;Melhoria;Usuário_7;Solicitação 368;Qualidade;Acesso;Rede;Item D;Marina;Baixa;Médio;2025-12-07;2025-12-09;19,32;11,93;30,22;Resolvido;Sim;1;4;Observação fictícia 368
+369;Dúvida;Usuário_30;Solicitação 369;Financeiro;Relatório;ERP;Item C;Julia;Média;Baixo;2025-03-03;2025-03-11;14,34;46,15;23,95;Fechado;Sim;3;1;Observação fictícia 369
+370;Dúvida;Usuário_26;Solicitação 370;RH;Sistema;Cadastro;Item B;Pedro;Média;Médio;2025-11-14;2025-11-14;2,78;50,93;6,54;Fechado;Sim;5;4;Observação fictícia 370
+371;Requisição;Usuário_75;Solicitação 371;Operações;Sistema;Power BI;Item C;Pedro;Crítica;Baixo;2026-01-16;2026-02-02;23,23;69,07;1,61;Aberto;Não;1;1;Observação fictícia 371
+372;Melhoria;Usuário_28;Solicitação 372;Operações;Hardware;Cadastro;Item D;Carlos;Alta;Médio;2025-12-20;2025-12-22;13,59;48,47;39,27;Fechado;Sim;2;2;Observação fictícia 372
+373;Incidente;Usuário_20;Solicitação 373;TI;Relatório;ERP;Item A;Marina;Média;Alto;2025-02-06;2025-02-24;16,47;63,61;1,29;Resolvido;Sim;4;2;Observação fictícia 373
+374;Melhoria;Usuário_117;Solicitação 374;RH;Sistema;Rede;Item C;Carlos;Crítica;Alto;2025-03-29;2025-04-11;6,18;58,98;19,62;Resolvido;Sim;5;5;Observação fictícia 374
+375;Dúvida;Usuário_85;Solicitação 375;Logística;Relatório;Rede;Item D;Julia;Crítica;Alto;2026-02-06;2026-02-26;18,36;12,3;12,68;Aberto;Não;2;4;Observação fictícia 375
+376;Melhoria;Usuário_119;Solicitação 376;TI;Relatório;Notebook;Item A;Marina;Média;Baixo;2026-01-11;2026-01-17;8,37;42,2;15,64;Resolvido;Sim;5;5;Observação fictícia 376
+377;Melhoria;Usuário_76;Solicitação 377;Financeiro;Sistema;Power BI;Item A;Pedro;Média;Baixo;2025-08-02;2025-08-09;21,09;66,13;14,7;Aberto;Não;1;1;Observação fictícia 377
+378;Dúvida;Usuário_52;Solicitação 378;Logística;Processo;Cadastro;Item B;Ana;Baixa;Médio;2025-06-18;2025-07-08;12,82;26,52;41,56;Aberto;Não;1;2;Observação fictícia 378
+379;Melhoria;Usuário_101;Solicitação 379;TI;Processo;ERP;Item C;Pedro;Média;Alto;2025-01-20;2025-01-27;21,11;31,24;9,21;Fechado;Sim;3;5;Observação fictícia 379
+380;Requisição;Usuário_37;Solicitação 380;Logística;Processo;Notebook;Item A;João;Média;Médio;2026-04-29;2026-05-01;16,78;22,45;34,59;Em Andamento;Não;2;1;Observação fictícia 380
+381;Dúvida;Usuário_109;Solicitação 381;Compras;Processo;Power BI;Item C;Pedro;Média;Alto;2025-12-29;2025-12-29;3,13;9,29;8,26;Fechado;Sim;5;2;Observação fictícia 381
+382;Requisição;Usuário_74;Solicitação 382;Compras;Relatório;Notebook;Item A;Julia;Baixa;Alto;2025-04-11;2025-04-20;10,88;57,95;30,44;Fechado;Sim;1;5;Observação fictícia 382
+383;Melhoria;Usuário_62;Solicitação 383;Compras;Relatório;ERP;Item D;Julia;Crítica;Baixo;2026-03-21;2026-03-27;4,69;50,37;8,73;Fechado;Sim;3;2;Observação fictícia 383
+384;Incidente;Usuário_83;Solicitação 384;Qualidade;Relatório;Notebook;Item A;Julia;Baixa;Médio;2025-12-25;2026-01-01;6,89;36,22;11,82;Fechado;Sim;4;3;Observação fictícia 384
+385;Melhoria;Usuário_42;Solicitação 385;Logística;Acesso;ERP;Item C;Marina;Baixa;Alto;2026-01-05;2026-01-14;2,46;58,82;18,77;Em Andamento;Não;4;4;Observação fictícia 385
+386;Melhoria;Usuário_40;Solicitação 386;Logística;Hardware;Notebook;Item B;Marina;Alta;Alto;2025-06-10;2025-06-10;17;17,38;29,88;Resolvido;Sim;5;5;Observação fictícia 386
+387;Incidente;Usuário_91;Solicitação 387;Compras;Acesso;Cadastro;Item B;Carlos;Crítica;Alto;2026-02-05;2026-02-19;5,65;7,56;45,01;Resolvido;Sim;5;3;Observação fictícia 387
+388;Incidente;Usuário_71;Solicitação 388;Operações;Relatório;Rede;Item C;João;Crítica;Alto;2026-02-16;2026-03-07;1,32;3,77;34,19;Resolvido;Sim;3;1;Observação fictícia 388
+389;Incidente;Usuário_120;Solicitação 389;Compras;Relatório;ERP;Item A;João;Baixa;Alto;2026-02-16;2026-03-07;13,15;23,78;42,3;Aberto;Não;1;5;Observação fictícia 389
+390;Incidente;Usuário_61;Solicitação 390;Qualidade;Sistema;Rede;Item D;Ana;Baixa;Baixo;2025-04-22;2025-05-07;6,8;52,13;8,95;Em Andamento;Não;2;3;Observação fictícia 390
+391;Melhoria;Usuário_53;Solicitação 391;Operações;Sistema;Rede;Item D;Carlos;Crítica;Alto;2025-11-28;2025-12-09;14,05;34,79;14,53;Fechado;Sim;1;5;Observação fictícia 391
+392;Requisição;Usuário_62;Solicitação 392;TI;Sistema;Power BI;Item D;Ana;Crítica;Baixo;2026-03-26;2026-04-10;8,86;8,64;43,9;Fechado;Sim;2;1;Observação fictícia 392
+393;Incidente;Usuário_115;Solicitação 393;RH;Processo;Rede;Item A;Carlos;Baixa;Médio;2026-01-28;2026-02-07;1,19;7,84;21,97;Em Andamento;Não;4;4;Observação fictícia 393
+394;Melhoria;Usuário_92;Solicitação 394;Operações;Processo;Rede;Item D;Carlos;Crítica;Médio;2026-05-16;2026-05-30;15,2;2,83;34,29;Aberto;Não;2;4;Observação fictícia 394
+395;Incidente;Usuário_82;Solicitação 395;Logística;Hardware;Notebook;Item D;Ana;Baixa;Médio;2025-11-30;2025-12-07;17,11;23,21;33,84;Fechado;Sim;2;2;Observação fictícia 395
+396;Requisição;Usuário_55;Solicitação 396;Operações;Hardware;Cadastro;Item B;Carlos;Média;Médio;2025-01-07;2025-01-26;1,56;69,22;18,37;Em Andamento;Não;2;3;Observação fictícia 396
+397;Melhoria;Usuário_42;Solicitação 397;RH;Sistema;ERP;Item A;Ana;Alta;Baixo;2025-02-28;2025-03-09;17,15;58,08;29,94;Resolvido;Sim;1;5;Observação fictícia 397
+398;Dúvida;Usuário_13;Solicitação 398;Qualidade;Hardware;Power BI;Item D;Marina;Alta;Médio;2025-01-23;2025-01-28;9,79;11,96;27,09;Aberto;Não;3;5;Observação fictícia 398
+399;Melhoria;Usuário_91;Solicitação 399;Operações;Processo;Cadastro;Item C;Ana;Média;Baixo;2025-02-19;2025-03-04;5,5;64,91;39,61;Em Andamento;Não;2;5;Observação fictícia 399
+400;Requisição;Usuário_67;Solicitação 400;Logística;Processo;Power BI;Item A;Carlos;Média;Médio;2025-06-02;2025-06-02;15,5;9,28;33,84;Resolvido;Sim;5;4;Observação fictícia 400
+401;Dúvida;Usuário_27;Solicitação 401;TI;Acesso;Cadastro;Item C;Marina;Crítica;Alto;2025-08-03;2025-08-15;17,45;52,09;24,4;Em Andamento;Não;4;3;Observação fictícia 401
+402;Requisição;Usuário_15;Solicitação 402;Financeiro;Hardware;ERP;Item B;Julia;Baixa;Alto;2025-04-18;2025-04-21;20,93;20,43;14,8;Fechado;Sim;2;3;Observação fictícia 402
+403;Requisição;Usuário_98;Solicitação 403;Financeiro;Sistema;ERP;Item D;Carlos;Baixa;Alto;2025-04-13;2025-04-25;2,63;13,67;2,25;Em Andamento;Não;5;5;Observação fictícia 403
+404;Dúvida;Usuário_93;Solicitação 404;Financeiro;Acesso;ERP;Item A;Marina;Alta;Baixo;2026-01-20;2026-01-28;5,01;22,57;34,24;Fechado;Sim;5;4;Observação fictícia 404
+405;Dúvida;Usuário_85;Solicitação 405;Compras;Processo;Notebook;Item B;Carlos;Baixa;Médio;2026-01-16;2026-01-20;20,6;23,58;36,55;Aberto;Não;1;1;Observação fictícia 405
+406;Melhoria;Usuário_97;Solicitação 406;Compras;Acesso;ERP;Item B;João;Alta;Alto;2025-10-19;2025-10-20;13,98;65,46;7,79;Fechado;Sim;2;1;Observação fictícia 406
+407;Melhoria;Usuário_17;Solicitação 407;Financeiro;Processo;ERP;Item B;João;Baixa;Alto;2025-02-26;2025-03-11;13,24;19,94;37,62;Aberto;Não;2;5;Observação fictícia 407
+408;Dúvida;Usuário_72;Solicitação 408;RH;Relatório;Notebook;Item C;Pedro;Média;Alto;2026-01-18;2026-01-24;11;54,37;19,96;Resolvido;Sim;3;5;Observação fictícia 408
+409;Requisição;Usuário_44;Solicitação 409;TI;Acesso;Rede;Item A;Carlos;Baixa;Alto;2026-02-03;2026-02-23;15,01;14,74;38,59;Resolvido;Sim;1;1;Observação fictícia 409
+410;Dúvida;Usuário_65;Solicitação 410;Logística;Processo;Notebook;Item A;Pedro;Alta;Baixo;2025-04-27;2025-04-29;16,26;17,77;20,63;Em Andamento;Não;2;5;Observação fictícia 410
+411;Requisição;Usuário_30;Solicitação 411;TI;Sistema;Cadastro;Item C;Carlos;Média;Médio;2025-03-28;2025-04-05;16,32;71,09;29,21;Aberto;Não;3;1;Observação fictícia 411
+412;Dúvida;Usuário_8;Solicitação 412;TI;Relatório;Power BI;Item C;Pedro;Média;Baixo;2025-09-12;2025-09-12;21,3;31,52;36,03;Em Andamento;Não;3;4;Observação fictícia 412
+413;Requisição;Usuário_38;Solicitação 413;Operações;Hardware;Notebook;Item D;Pedro;Média;Médio;2026-03-03;2026-03-05;6,81;10,6;9,56;Resolvido;Sim;3;1;Observação fictícia 413
+414;Dúvida;Usuário_101;Solicitação 414;TI;Processo;ERP;Item D;João;Média;Médio;2025-08-27;2025-09-11;18,05;27,18;39,48;Aberto;Não;2;2;Observação fictícia 414
+415;Melhoria;Usuário_63;Solicitação 415;Logística;Hardware;Cadastro;Item B;Julia;Crítica;Alto;2025-05-05;2025-05-25;14,96;69,46;47,3;Fechado;Sim;1;3;Observação fictícia 415
+416;Melhoria;Usuário_116;Solicitação 416;Compras;Acesso;Notebook;Item C;João;Média;Alto;2025-12-02;2025-12-22;9,35;3,05;36,72;Aberto;Não;3;1;Observação fictícia 416
+417;Melhoria;Usuário_103;Solicitação 417;Financeiro;Relatório;Rede;Item B;Carlos;Média;Baixo;2025-06-13;2025-06-24;8,42;59,59;42,15;Em Andamento;Não;3;2;Observação fictícia 417
+418;Incidente;Usuário_27;Solicitação 418;Qualidade;Sistema;Cadastro;Item D;João;Média;Médio;2025-09-19;2025-09-27;1;11,84;42,77;Fechado;Sim;3;5;Observação fictícia 418
+419;Requisição;Usuário_97;Solicitação 419;Operações;Sistema;ERP;Item D;Pedro;Crítica;Baixo;2025-11-26;2025-12-16;7,36;2,18;37,95;Resolvido;Sim;2;3;Observação fictícia 419
+420;Requisição;Usuário_15;Solicitação 420;TI;Acesso;ERP;Item C;Pedro;Crítica;Alto;2025-07-30;2025-08-02;4,45;11,47;34,17;Aberto;Não;3;4;Observação fictícia 420
+421;Dúvida;Usuário_116;Solicitação 421;Operações;Processo;Cadastro;Item A;Marina;Crítica;Alto;2026-03-31;2026-04-14;15,52;6,11;13,12;Resolvido;Sim;2;2;Observação fictícia 421
+422;Dúvida;Usuário_83;Solicitação 422;TI;Hardware;Rede;Item D;Pedro;Alta;Alto;2025-11-27;2025-12-03;13,68;22,82;27,2;Fechado;Sim;4;4;Observação fictícia 422
+423;Dúvida;Usuário_51;Solicitação 423;Compras;Hardware;Power BI;Item A;Ana;Média;Médio;2025-10-24;2025-10-27;5,9;58,71;20,43;Em Andamento;Não;2;5;Observação fictícia 423
+424;Dúvida;Usuário_60;Solicitação 424;RH;Sistema;Notebook;Item A;Carlos;Média;Médio;2025-11-16;2025-11-16;14,07;16,04;30,53;Em Andamento;Não;1;2;Observação fictícia 424
+425;Dúvida;Usuário_114;Solicitação 425;TI;Processo;Rede;Item A;Carlos;Média;Médio;2025-03-01;2025-03-05;4,26;16,9;1,88;Em Andamento;Não;4;5;Observação fictícia 425
+426;Dúvida;Usuário_67;Solicitação 426;Compras;Processo;Cadastro;Item D;João;Média;Médio;2025-08-08;2025-08-10;20,76;26,85;22,21;Resolvido;Sim;1;1;Observação fictícia 426
+427;Incidente;Usuário_37;Solicitação 427;Qualidade;Sistema;Notebook;Item B;Marina;Alta;Alto;2025-08-05;2025-08-17;14,59;50,01;10,47;Resolvido;Sim;2;2;Observação fictícia 427
+428;Dúvida;Usuário_39;Solicitação 428;Qualidade;Relatório;Power BI;Item A;Julia;Baixa;Alto;2025-02-15;2025-03-03;2,57;8,7;5,52;Fechado;Sim;5;4;Observação fictícia 428
+429;Incidente;Usuário_57;Solicitação 429;Logística;Processo;ERP;Item C;Carlos;Média;Alto;2025-09-04;2025-09-15;15,18;45,01;13,01;Em Andamento;Não;5;4;Observação fictícia 429
+430;Requisição;Usuário_72;Solicitação 430;RH;Sistema;Cadastro;Item D;Marina;Alta;Baixo;2025-11-13;2025-11-23;12,28;21,74;1,32;Em Andamento;Não;4;2;Observação fictícia 430
+431;Dúvida;Usuário_36;Solicitação 431;Qualidade;Hardware;Rede;Item C;Marina;Crítica;Médio;2025-09-19;2025-10-02;0,98;14,37;6,38;Em Andamento;Não;3;2;Observação fictícia 431
+432;Melhoria;Usuário_81;Solicitação 432;Financeiro;Sistema;Cadastro;Item B;Carlos;Média;Médio;2025-09-12;2025-09-18;5,92;60,82;28,39;Resolvido;Sim;2;4;Observação fictícia 432
+433;Incidente;Usuário_20;Solicitação 433;Operações;Processo;Cadastro;Item D;João;Alta;Alto;2026-01-18;2026-01-28;8,69;46,37;31,78;Aberto;Não;4;4;Observação fictícia 433
+434;Requisição;Usuário_19;Solicitação 434;RH;Hardware;Notebook;Item D;Julia;Alta;Médio;2025-12-20;2025-12-30;20,15;37,31;43,56;Resolvido;Sim;4;5;Observação fictícia 434
+435;Dúvida;Usuário_48;Solicitação 435;Financeiro;Acesso;Notebook;Item C;Julia;Crítica;Médio;2025-06-03;2025-06-23;5,55;68,19;47,4;Fechado;Sim;3;4;Observação fictícia 435
+436;Requisição;Usuário_96;Solicitação 436;Qualidade;Processo;Notebook;Item A;João;Alta;Médio;2025-04-28;2025-05-07;20,97;27,67;43,36;Resolvido;Sim;1;5;Observação fictícia 436
+437;Dúvida;Usuário_77;Solicitação 437;Compras;Acesso;Rede;Item C;Ana;Média;Alto;2025-12-14;2025-12-29;11,12;49,37;7,11;Fechado;Sim;4;3;Observação fictícia 437
+438;Melhoria;Usuário_116;Solicitação 438;TI;Acesso;Power BI;Item C;Marina;Média;Baixo;2026-05-02;2026-05-19;17,48;3,85;3,9;Em Andamento;Não;2;2;Observação fictícia 438
+439;Requisição;Usuário_53;Solicitação 439;RH;Acesso;ERP;Item A;João;Média;Alto;2025-01-02;2025-01-10;10,09;61,76;44,14;Resolvido;Sim;1;1;Observação fictícia 439
+440;Incidente;Usuário_96;Solicitação 440;Financeiro;Hardware;Notebook;Item D;João;Baixa;Alto;2025-10-31;2025-11-17;18,18;39,21;16,6;Em Andamento;Não;1;3;Observação fictícia 440
+441;Dúvida;Usuário_108;Solicitação 441;Compras;Processo;Power BI;Item A;João;Baixa;Médio;2026-03-25;2026-04-03;15,21;58,69;17,88;Aberto;Não;5;2;Observação fictícia 441
+442;Requisição;Usuário_116;Solicitação 442;Financeiro;Acesso;ERP;Item D;Ana;Baixa;Baixo;2025-12-19;2025-12-23;7,31;56,21;32,75;Fechado;Sim;1;2;Observação fictícia 442
+443;Requisição;Usuário_24;Solicitação 443;Financeiro;Acesso;Rede;Item D;Julia;Baixa;Baixo;2026-03-09;2026-03-29;8,99;33,92;30,52;Aberto;Não;1;1;Observação fictícia 443
+444;Requisição;Usuário_88;Solicitação 444;RH;Relatório;Cadastro;Item C;Julia;Média;Baixo;2025-11-25;2025-12-15;14,92;25,87;31,71;Fechado;Sim;1;1;Observação fictícia 444
+445;Dúvida;Usuário_55;Solicitação 445;TI;Relatório;Cadastro;Item A;Marina;Baixa;Baixo;2025-08-04;2025-08-23;17,12;0,93;45,98;Resolvido;Sim;4;4;Observação fictícia 445
+446;Melhoria;Usuário_87;Solicitação 446;Operações;Processo;Power BI;Item A;Marina;Baixa;Médio;2026-02-17;2026-03-09;9,23;53,33;13,99;Aberto;Não;2;2;Observação fictícia 446
+447;Melhoria;Usuário_9;Solicitação 447;RH;Relatório;Rede;Item B;Ana;Crítica;Médio;2025-04-20;2025-05-06;9,65;23,97;23,87;Aberto;Não;1;1;Observação fictícia 447
+448;Dúvida;Usuário_39;Solicitação 448;Logística;Sistema;Cadastro;Item D;Pedro;Crítica;Médio;2025-06-07;2025-06-11;16,14;13,44;23,38;Fechado;Sim;1;4;Observação fictícia 448
+449;Incidente;Usuário_32;Solicitação 449;TI;Processo;Notebook;Item D;João;Crítica;Baixo;2025-01-02;2025-01-05;10,72;42,95;47,49;Fechado;Sim;2;2;Observação fictícia 449
+450;Melhoria;Usuário_13;Solicitação 450;Financeiro;Sistema;Notebook;Item D;Julia;Baixa;Baixo;2025-12-26;2025-12-29;13,32;1,23;39,84;Resolvido;Sim;2;4;Observação fictícia 450
+451;Incidente;Usuário_72;Solicitação 451;Compras;Processo;Cadastro;Item B;Pedro;Alta;Baixo;2025-01-29;2025-02-04;16,6;59,15;20,16;Resolvido;Sim;4;2;Observação fictícia 451
+452;Melhoria;Usuário_75;Solicitação 452;Operações;Hardware;Rede;Item C;Pedro;Baixa;Alto;2026-01-11;2026-01-25;15,34;52,24;23,68;Resolvido;Sim;5;3;Observação fictícia 452
+453;Requisição;Usuário_34;Solicitação 453;Financeiro;Sistema;ERP;Item D;João;Baixa;Alto;2025-02-26;2025-03-03;19,51;2,39;19,33;Resolvido;Sim;5;5;Observação fictícia 453
+454;Dúvida;Usuário_109;Solicitação 454;Compras;Acesso;Cadastro;Item C;Ana;Alta;Baixo;2025-06-10;2025-06-11;1,79;38,07;9,89;Fechado;Sim;3;3;Observação fictícia 454
+455;Melhoria;Usuário_12;Solicitação 455;Compras;Hardware;Rede;Item B;João;Alta;Alto;2025-10-12;2025-10-14;16,99;7,38;37,56;Resolvido;Sim;4;2;Observação fictícia 455
+456;Requisição;Usuário_46;Solicitação 456;RH;Hardware;ERP;Item C;Marina;Alta;Médio;2025-06-11;2025-06-24;14,3;38,23;16,62;Aberto;Não;2;4;Observação fictícia 456
+457;Incidente;Usuário_80;Solicitação 457;Financeiro;Acesso;Notebook;Item B;Marina;Alta;Alto;2026-01-31;2026-02-20;2,37;18,37;29,35;Fechado;Sim;5;2;Observação fictícia 457
+458;Melhoria;Usuário_41;Solicitação 458;Logística;Hardware;Notebook;Item D;Pedro;Alta;Alto;2026-01-03;2026-01-06;5,04;61,23;27,14;Fechado;Sim;1;1;Observação fictícia 458
+459;Incidente;Usuário_97;Solicitação 459;Logística;Processo;Cadastro;Item D;Ana;Alta;Médio;2025-08-09;2025-08-23;2,91;61,03;27,02;Resolvido;Sim;3;3;Observação fictícia 459
+460;Incidente;Usuário_9;Solicitação 460;Logística;Hardware;ERP;Item B;Julia;Alta;Médio;2025-12-12;2025-12-25;10,59;44,28;44,36;Em Andamento;Não;4;5;Observação fictícia 460
+461;Dúvida;Usuário_42;Solicitação 461;Financeiro;Relatório;Rede;Item A;Carlos;Média;Alto;2025-04-19;2025-05-01;6,98;66,9;18,37;Resolvido;Sim;2;3;Observação fictícia 461
+462;Dúvida;Usuário_3;Solicitação 462;TI;Processo;ERP;Item C;Julia;Baixa;Médio;2025-04-14;2025-04-30;12,42;66,57;30,58;Aberto;Não;3;4;Observação fictícia 462
+463;Melhoria;Usuário_35;Solicitação 463;Operações;Acesso;Power BI;Item C;Marina;Crítica;Baixo;2025-07-05;2025-07-10;1,3;9,53;44,18;Resolvido;Sim;1;5;Observação fictícia 463
+464;Requisição;Usuário_71;Solicitação 464;Logística;Processo;Notebook;Item D;Pedro;Média;Baixo;2025-09-05;2025-09-10;8,71;16,65;13,23;Aberto;Não;3;1;Observação fictícia 464
+465;Dúvida;Usuário_76;Solicitação 465;Compras;Relatório;Notebook;Item D;Pedro;Alta;Baixo;2025-11-12;2025-11-25;1,47;51,17;36,8;Resolvido;Sim;3;3;Observação fictícia 465
+466;Incidente;Usuário_61;Solicitação 466;Compras;Hardware;ERP;Item A;João;Crítica;Médio;2025-02-19;2025-03-11;14,79;28,69;38,19;Resolvido;Sim;4;4;Observação fictícia 466
+467;Incidente;Usuário_92;Solicitação 467;Financeiro;Acesso;ERP;Item B;Julia;Crítica;Baixo;2025-04-29;2025-05-02;2,78;54,37;13,83;Aberto;Não;4;3;Observação fictícia 467
+468;Melhoria;Usuário_94;Solicitação 468;Financeiro;Processo;Rede;Item B;João;Baixa;Alto;2026-01-13;2026-01-15;13,55;22,86;26,68;Fechado;Sim;3;4;Observação fictícia 468
+469;Dúvida;Usuário_27;Solicitação 469;TI;Relatório;Cadastro;Item A;Julia;Crítica;Médio;2025-10-07;2025-10-07;15,64;61,81;18,37;Aberto;Não;3;5;Observação fictícia 469
+470;Melhoria;Usuário_65;Solicitação 470;Qualidade;Acesso;Rede;Item D;Pedro;Baixa;Baixo;2025-05-06;2025-05-15;6,12;4,85;3,3;Aberto;Não;1;3;Observação fictícia 470
+471;Melhoria;Usuário_19;Solicitação 471;RH;Acesso;ERP;Item C;João;Média;Baixo;2026-03-10;2026-03-27;18,57;63,17;46,55;Resolvido;Sim;4;2;Observação fictícia 471
+472;Requisição;Usuário_38;Solicitação 472;Operações;Processo;Power BI;Item A;Julia;Baixa;Baixo;2026-03-14;2026-03-30;9,77;58,33;47,96;Resolvido;Sim;2;1;Observação fictícia 472
+473;Melhoria;Usuário_9;Solicitação 473;RH;Relatório;Cadastro;Item A;Pedro;Alta;Alto;2026-04-24;2026-04-25;19,85;35,75;38,56;Em Andamento;Não;1;2;Observação fictícia 473
+474;Incidente;Usuário_45;Solicitação 474;TI;Processo;Notebook;Item C;Pedro;Crítica;Baixo;2026-03-23;2026-04-05;18,52;28,42;1,64;Resolvido;Sim;1;4;Observação fictícia 474
+475;Requisição;Usuário_101;Solicitação 475;RH;Relatório;Notebook;Item A;João;Média;Baixo;2025-01-30;2025-02-01;19,99;37,5;12,49;Fechado;Sim;4;5;Observação fictícia 475
+476;Melhoria;Usuário_35;Solicitação 476;Operações;Relatório;Cadastro;Item D;Julia;Baixa;Alto;2025-07-14;2025-07-21;8,1;38,68;47,37;Em Andamento;Não;4;4;Observação fictícia 476
+477;Dúvida;Usuário_119;Solicitação 477;Financeiro;Sistema;ERP;Item A;João;Alta;Médio;2025-04-18;2025-04-19;9,31;46,21;28,71;Em Andamento;Não;4;2;Observação fictícia 477
+478;Melhoria;Usuário_54;Solicitação 478;RH;Relatório;Power BI;Item D;Ana;Alta;Médio;2025-09-04;2025-09-18;9,34;22,94;7,76;Em Andamento;Não;1;2;Observação fictícia 478
+479;Incidente;Usuário_120;Solicitação 479;TI;Acesso;ERP;Item A;João;Média;Alto;2025-10-29;2025-11-03;22,87;20,6;30,27;Aberto;Não;5;3;Observação fictícia 479
+480;Requisição;Usuário_37;Solicitação 480;Financeiro;Hardware;Rede;Item B;Pedro;Alta;Baixo;2026-02-03;2026-02-12;2,58;46,28;45,47;Resolvido;Sim;4;4;Observação fictícia 480
+481;Dúvida;Usuário_78;Solicitação 481;Financeiro;Sistema;Cadastro;Item B;Pedro;Alta;Baixo;2025-07-02;2025-07-12;0,6;19,96;11,94;Fechado;Sim;1;1;Observação fictícia 481
+482;Melhoria;Usuário_25;Solicitação 482;Financeiro;Processo;Power BI;Item C;Carlos;Baixa;Médio;2026-02-14;2026-03-06;9,73;10,85;46,77;Fechado;Sim;1;3;Observação fictícia 482
+483;Requisição;Usuário_38;Solicitação 483;RH;Relatório;ERP;Item B;João;Alta;Alto;2026-03-13;2026-03-27;23,98;51,63;43,3;Em Andamento;Não;3;5;Observação fictícia 483
+484;Dúvida;Usuário_79;Solicitação 484;Compras;Relatório;Power BI;Item B;Ana;Alta;Médio;2025-09-13;2025-09-16;19,55;55,88;47,69;Fechado;Sim;1;3;Observação fictícia 484
+485;Melhoria;Usuário_95;Solicitação 485;RH;Relatório;ERP;Item A;Marina;Crítica;Médio;2025-11-29;2025-12-16;8,72;25,38;42,82;Aberto;Não;1;5;Observação fictícia 485
+486;Dúvida;Usuário_91;Solicitação 486;TI;Hardware;Power BI;Item B;Carlos;Alta;Baixo;2025-12-15;2026-01-04;6,81;50,42;31,28;Fechado;Sim;1;5;Observação fictícia 486
+487;Melhoria;Usuário_47;Solicitação 487;Logística;Hardware;Notebook;Item A;João;Crítica;Médio;2025-08-16;2025-08-23;1,52;32;15,58;Aberto;Não;2;3;Observação fictícia 487
+488;Requisição;Usuário_92;Solicitação 488;Compras;Processo;Notebook;Item B;Pedro;Crítica;Médio;2025-12-22;2026-01-02;21,13;31,06;10,78;Resolvido;Sim;4;1;Observação fictícia 488
+489;Melhoria;Usuário_117;Solicitação 489;Compras;Acesso;Notebook;Item D;Carlos;Alta;Médio;2026-03-07;2026-03-20;13,02;45,45;46,83;Em Andamento;Não;2;1;Observação fictícia 489
+490;Dúvida;Usuário_49;Solicitação 490;Financeiro;Acesso;Notebook;Item B;Marina;Baixa;Médio;2025-02-24;2025-03-09;22,6;50,38;6,71;Aberto;Não;2;3;Observação fictícia 490
+491;Dúvida;Usuário_108;Solicitação 491;Qualidade;Acesso;Cadastro;Item B;João;Alta;Médio;2025-08-26;2025-09-15;12,4;19,75;8,8;Aberto;Não;1;1;Observação fictícia 491
+492;Requisição;Usuário_44;Solicitação 492;RH;Hardware;Rede;Item B;Carlos;Baixa;Médio;2025-08-27;2025-09-08;10,26;19,59;16,97;Resolvido;Sim;4;1;Observação fictícia 492
+493;Dúvida;Usuário_30;Solicitação 493;Financeiro;Hardware;Rede;Item D;Marina;Alta;Baixo;2025-06-14;2025-07-03;18,95;50,12;45,03;Aberto;Não;1;1;Observação fictícia 493
+494;Dúvida;Usuário_1;Solicitação 494;TI;Hardware;Rede;Item D;Carlos;Média;Baixo;2025-09-13;2025-09-29;17,81;48,51;47,65;Fechado;Sim;4;4;Observação fictícia 494
+495;Requisição;Usuário_85;Solicitação 495;Logística;Relatório;Cadastro;Item A;Pedro;Alta;Alto;2025-11-05;2025-11-07;15,6;66,54;24,72;Em Andamento;Não;1;2;Observação fictícia 495
+496;Dúvida;Usuário_56;Solicitação 496;Compras;Processo;Cadastro;Item B;Marina;Média;Baixo;2025-12-04;2025-12-07;8,42;33,17;22,18;Resolvido;Sim;2;1;Observação fictícia 496
+497;Dúvida;Usuário_117;Solicitação 497;Operações;Hardware;Rede;Item A;Carlos;Alta;Alto;2025-04-01;2025-04-02;5,54;67,29;31,76;Em Andamento;Não;1;5;Observação fictícia 497
+498;Dúvida;Usuário_55;Solicitação 498;Operações;Relatório;Rede;Item A;Marina;Média;Alto;2025-12-21;2026-01-01;13,28;55,54;44,22;Aberto;Não;3;2;Observação fictícia 498
+499;Dúvida;Usuário_47;Solicitação 499;Compras;Hardware;Rede;Item B;João;Alta;Baixo;2025-01-27;2025-02-10;9,97;47,89;1,96;Em Andamento;Não;2;2;Observação fictícia 499
+500;Dúvida;Usuário_67;Solicitação 500;Logística;Hardware;Rede;Item D;João;Crítica;Médio;2025-05-13;2025-05-15;11,63;31,29;39,11;Resolvido;Sim;1;5;Observação fictícia 500
